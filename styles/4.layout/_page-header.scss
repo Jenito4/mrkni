@@ -1,0 +1,204 @@
+.page-header {
+  padding: 5px 0 30px;
+  background: var(--color-white);
+  z-index: 100;
+  position: relative;
+
+  @media only screen and (min-width: 768px) {
+    padding: 60px 0 30px;
+  }
+
+  .page-header__inner {
+    padding: 0 10px 0 20px;
+    width: 1300px;
+    margin: 0 auto;
+    max-width: 100%;
+    display: block;
+    justify-content: space-between;
+    flex-wrap: wrap;
+
+    @media only screen and (min-width: $breakpoint-nav--desktop) {
+      padding: 0 30px;
+    }
+
+    h1 {
+      margin-bottom: 0;
+      font-weight: 500;
+      color: var(--color-dark-blue);
+      font-size: 1.8rem;
+      margin-top: 5px;
+      font-family: "Poppins", sans-serif;
+
+      @media only screen and (max-width: 768px) {
+        margin-top: 30px;
+      }
+
+      @media only screen and (min-width: 768px) {
+        font-size: 2.5rem;
+      }
+    }
+  }
+
+  .page-header__preTitleContainer {
+    display: flex;
+    align-items: flex-end;
+  }
+
+  .page-header__type {
+    margin: 0 0 3px 10px;
+    display: inline-flex;
+    background-color: #0072bc;
+    padding: 1px 21px;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: #fff;
+    border-radius: 2px;
+    font-size: 0.75rem;
+    font-family: "Poppins", sans-serif;
+  }
+
+  .page-header__preTitle {
+    color: #bfbfbf;
+    text-transform: uppercase;
+    margin-bottom: 0;
+    font-weight: 300;
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.8rem;
+
+    a {
+      text-decoration: none;
+      color: #bfbfbf;
+
+      &:hover,
+      &:focus {
+        text-decoration: underline;
+      }
+    }
+
+    @media only screen and (min-width: 768px) {
+      font-size: 1rem;
+    }
+  }
+
+  .page-header__bottom {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+  }
+
+  .page-header__bottomRight {
+    @media only screen and (max-width: 767px) {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      background-color: #011e3f;
+      text-align: center;
+      display: flex;
+
+      .page-header__socials {
+        display: flex;
+        justify-content: space-between;
+        width: 100%;
+
+        .page-header__social {
+          margin: 0 auto;
+          width: 100%;
+          display: flex;
+          justify-content: center;
+          padding: 10px 0;
+          border-right: 1px solid #7c7c7c;
+        }
+      }
+    }
+  }
+
+  .page-header__bottomRight .page-header__socials {
+    display: flex;
+  }
+
+  .page-header__links {
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: 20px;
+
+    a {
+      color: white;
+      display: flex;
+      align-items: center;
+      font-size: 0.95rem;
+      margin-right: 25px;
+      font-weight: 300;
+      text-decoration: none;
+
+      &:hover,
+      &:focus {
+        text-decoration: underline;
+      }
+    }
+
+    svg {
+      width: 15px;
+      height: 16px;
+      fill: white !important;
+      display: block;
+      margin-right: 10px;
+      margin-top: 5px;
+      margin-bottom: 1px;
+    }
+  }
+
+  .page-header__social {
+    margin-left: 10px;
+
+    svg {
+      width: 20px;
+      height: 20px;
+    }
+
+    &:hover,
+    &:focus {
+      opacity: 0.9;
+    }
+  }
+
+  .page-header__topRight {
+    display: flex;
+    align-items: flex-end;
+
+    a {
+      padding: 0.4rem 1.5rem;
+    }
+  }
+}
+
+.prodane .page-header__topRight,
+.v-nabidce .page-header__topRight,
+.chci-prodat .page-header__topRight {
+  justify-content: center;
+	margin-top: 4rem;
+}
+
+.chci-prodat .page-header .page-header__inner,
+.potvrzeni .page-header .page-header__inner {
+	display: none;
+}
+
+.o-nas,
+.mrkni-na-finance,
+.nase-sluzby,
+.reference,
+.blog,
+.blog-stranka,
+.kontakt {
+  .page-header__inner {
+    justify-content: center;
+  }
+}
+
+.blog-stranka h2,
+.blog-stranka .special__btnPosts,
+.blog-stranka .wwb-posts::after {
+  display: none !important;
+}

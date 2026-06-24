@@ -1,0 +1,17 @@
+/**
+ * The following styles get applied inside the editor only.
+ *
+ * Replace them with your own styles or remove the file completely.
+ */
+
+//.wp-block-create-block-wwb-nemovitosti-slider {
+//	border: 1px dotted #f00;
+//}
+
+.wwb-reference-slider {
+  .swiper-wrapper {
+	.swiper-slide:not(:first-child) {
+	  display: none;
+	}
+  }
+}

@@ -1,0 +1,192 @@
+/**
+ * The following styles get applied both on the front of your site
+ * and in the editor.
+ *
+ * Replace them with your own styles or remove the file completely.
+ */
+
+.wwb-main-image-slider {
+  position: relative;
+
+  .swiper {
+	@media only screen and (min-width: 768px) {
+	  width: 100%;
+	}
+  }
+
+  .swiper-slide {
+	display: flex;
+	flex-direction: column;
+  }
+
+  .wwb-main-image-slider__image {
+	position: relative;
+	width: 350px;
+	margin: 0 auto;
+	max-width: 100%;
+
+	img {
+	  width: 70%;
+	  filter: grayscale(100%);
+	  max-height: 90px;
+	  object-fit: contain;
+	  margin: auto;
+
+	  @media only screen and (min-width: 600px) {
+		width: 100%;
+	  }
+	}
+
+	  h3 {
+		  text-align: center;
+		  padding-bottom: 20px;
+	  }
+  }
+}
+
+.mainImage__container {
+	position: relative;
+
+	img {
+		width: 100vw;
+		height: 100vh;
+		object-fit: cover;
+	}
+}
+
+.wwb-main-image__content {
+	position: absolute;
+	max-width: 100%;
+	top: 50%;
+	transform: translate(-50%, -50%);
+	left: 50%;
+	display: flex;
+	flex-direction: column;
+	gap: 2rem;
+	z-index: 1;
+
+	@media only screen and (max-width: 787px) {
+		bottom: 5%;
+		top: unset;
+	}
+
+	.wwb-main-image__content-heading {
+		display: grid;
+
+		h1 {
+			font-size: 1.7rem;
+			font-weight: 800;
+			text-transform: uppercase;
+			color: white;
+			margin-bottom: 20px;
+
+			@media only screen and (min-width: 768px) {
+				font-size: 2.25em;
+			}
+
+			&:after {
+				display: none;
+			}
+		}
+
+		p {
+			margin: unset;
+			color: var(--color-white);
+			text-align: center;
+			display: block;
+		}
+	}
+
+	.wwb-hero__content {
+		display: none;
+		margin-bottom: 35px;
+
+		@media only screen and (min-width: 576px) {
+			display: block;
+		}
+
+		@media only screen and (min-width: 992px) {
+			margin-bottom: 55px;
+		}
+	}
+
+	.wp-block-button.is-style-btn--whiteInverted .wp-block-button__link {
+		@media only screen and (max-width: 767px) {
+			font-size: 16px !important;
+			padding: 10px !important;
+		}
+	}
+
+	.wwb-main-image__buttons {
+		display: flex;
+		gap: 1rem;
+	}
+}
+
+.wwb-main-image-slider__next,
+.wwb-main-image-slider__prev {
+  color: var(--color-grey)!important;
+  top: 68px !important;
+  transform: translateY(-50%);
+  //display: none !important;
+  //
+  @media only screen and (min-width: 768px) {
+	  top: 88px !important;
+  }
+
+	@media only screen and (min-width: 787px) {
+		top: 72px !important;
+	}
+
+	@media only screen and (min-width: 900px) {
+		top: 88px !important;
+	}
+
+  &:hover,
+  &:focus {
+	color: var(--color-blue) !important;
+  }
+}
+
+.wwb-main-image-slider__prev {
+	left: 0 !important;
+
+  @media only screen and (min-width: 1265px) {
+	left: -70px !important;
+  }
+
+  @media only screen and (min-width: 1440px) {
+	left: -120px !important;
+  }
+}
+
+.wwb-main-image-slider__next {
+	right: 0 !important;
+
+  @media only screen and (min-width: 1265px) {
+	right: -70px !important;
+  }
+
+  @media only screen and (min-width: 1440px) {
+	right: -120px !important;
+  }
+}
+
+.wp-block-button.is-style-btn--whiteInverted {
+	.wp-block-button__link {
+		cursor: pointer;
+		color: var(--color-dark-blue);
+		border: 2px solid var(--color-white);
+		font-weight: 500;
+		background-color: white;
+		opacity: .7;
+		font-family: "Poppins", sans-serif;
+		padding: 10px 1.65rem!important;
+		box-shadow: 0px 10px 14px -7px rgba(0, 0, 0, 0.3);
+
+		&:hover,
+		&:focus {
+			opacity: 0.9;
+		}
+	}
+}

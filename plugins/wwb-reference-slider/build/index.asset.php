@@ -1,0 +1,1 @@
+<?php return array('dependencies' => array('wp-block-editor', 'wp-blocks', 'wp-editor', 'wp-element', 'wp-i18n'), 'version' => 'e6e891a27e0775c61b2fcd1abdb15614');

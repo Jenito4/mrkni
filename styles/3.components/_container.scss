@@ -1,0 +1,225 @@
+.wwContainer {
+  width: 1300px;
+  margin: 0 auto;
+  max-width: 100%;
+  padding: 0 20px;
+}
+
+.wwContainerGrey {
+  padding-top: 50px;
+  padding-bottom: 50px;
+  background-color: #f2f2f2;
+
+  @media only screen and (min-width: 1124px) {
+    padding-bottom: 100px;
+  }
+}
+
+body.odhad-ceny {
+  .page-header {
+    padding: 0;
+
+    h1 {
+      display: none;
+    }
+  }
+
+  form {
+    margin: auto;
+  }
+
+  .calculation {
+    h1 {
+      color: var(--color-dark-blue) !important;
+    }
+
+    .image,
+    .btn {
+      border-radius: unset !important;
+    }
+  }
+}
+
+.joinUs-container {
+  .wp-block-columns {
+    gap: 4rem;
+
+    .wp-block-columns {
+      gap: 1rem;
+
+      .wp-block-column {
+        margin: auto;
+
+        .uagb-icon-list__wrap {
+          .uagb-icon-list__label {
+            strong {
+              font-weight: 600;
+            }
+          }
+
+          .wp-block-uagb-icon-list-child:has(a[href]) .uagb-icon-list__label {
+              text-decoration: underline;
+          }
+
+          .wp-block-uagb-icon-list-child a[href] + .uagb-icon-list__source-wrap + .uagb-icon-list__label {
+              text-decoration: underline;
+          }
+        }
+      }
+    }
+  }
+}
+
+.wwb-reviews__personInfo {
+	margin: auto 15px;
+}
+
+.wwb-makler__image {
+	margin-bottom: 20px;
+}
+
+#smartsupp-widget-container div {
+	bottom: 50px !important;
+}
+
+.wwb-nemovitosti-slider {
+	margin-bottom: 0;
+
+  .wp-block-button {
+	  margin-top: 30px;
+  }
+}
+
+.wwb-main-image__buttons {
+  display: flex;
+  gap: 1rem;
+  flex-direction: column;
+  flex-grow: 1;
+  flex-shrink: 0;
+  flex-basis: 100%;
+  justify-content: center;
+}
+
+.wwb-main-image__buttons {
+  @media only screen and (min-width: 768px) {
+    flex-direction: row;
+  }
+
+  .wp-block-button .wp-block-button__link {
+    display: block;
+    width: 225px;
+    max-width: 80%;
+    margin: 0 auto;
+    background-color: #109dc9;
+    border-color: #109dc9;
+    color: #fff;
+    opacity: 1;
+    transition: opacity .25s ease;
+    font-family: "Poppins", sans-serif;
+
+
+    @media only screen and (min-width: 768px) {
+      width: auto;
+      max-width: none;
+    }
+
+    &:hover {
+      background-color: #1a8baf;
+      border-color: #1a8baf;
+      opacity: .8;
+      transition: opacity .25s ease;
+    }
+  }
+
+  .wp-block-button:nth-child(2) .wp-block-button__link {
+    color: #1a8baf;
+    background-color: #fff;
+    border-color: #fff;
+    opacity: 1;
+    transition: opacity .25s ease;
+
+    &:hover {
+      background-color: #dfdfdf;
+      border-color: #dfdfdf;
+      opacity: 0.9;
+      transition: opacity .25s ease;
+    }
+  }
+}
+
+.szn-ending-tooltip.show-bubble,
+body .ti-header.source-Google, body #mapa .szn-ending-popup-cover {
+	display: none !important;
+}
+
+.sellEstate__container {
+  .wp-block-columns {
+    margin-bottom: 0;
+  }
+}
+
+.single-makler {
+  @media only screen and (min-width: 768px) {
+    padding-top: 60px;
+  }
+  
+  .wp-block-column {
+    margin: auto;
+
+    .wp-block-social-links {
+      margin-left: -5px;
+
+      .wp-social-link svg {
+        fill: var(--color-dark-blue) !important;
+        height: 40px;
+        width: 40px;
+      }
+    }
+
+    .wp-block-uagb-icon-list-child .uagb-icon-list__source-wrap svg {
+      height: 25px !important;
+      width: 25px !important;
+    }
+
+    img {
+      max-height: 450px;
+      width: auto;
+      margin: auto;
+    }
+  }
+}
+
+.services__container {
+  .uagb-section__inner-wrap, .wp-block-column {
+    width: 100% !important;
+  }
+}
+
+.pridej-se-k-nam,
+.mrkni-na-finance,
+.single-makler {
+  .wp-block-uagb-icon-list-child {
+    font-family: "Poppins", sans-serif;
+    text-decoration: underline !important;
+        
+    &:hover {
+      text-decoration: none !important;
+    }
+
+    .uagb-icon-list__wrap {
+      a {
+        text-decoration: underline !important;
+        
+        &:hover {
+          text-decoration: none !important;
+        }
+      }
+    }
+  }
+}
+
+.uagb-icon-list__label {
+  strong {
+    font-weight: 600;
+  }
+}

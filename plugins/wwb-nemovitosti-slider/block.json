@@ -1,0 +1,18 @@
+{
+	"$schema": "https://json.schemastore.org/block.json",
+	"apiVersion": 2,
+	"name": "create-block/wwb-nemovitosti-slider",
+	"version": "1.0.0",
+	"title": "Nemovitosti - slider",
+	"category": "wwb-category",
+	"icon": "admin-multisite",
+	"description": "Slider vybraných nemovitostí",
+	"supports": {
+		"html": false,
+	    "multiple": false
+	},
+	"textdomain": "wwb-nemovitosti-slider",
+	"editorScript": "file:./build/index.js",
+	"editorStyle": "file:./build/index.css",
+	"style": "file:./build/style-index.css"
+}

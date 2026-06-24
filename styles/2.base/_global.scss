@@ -1,0 +1,55 @@
+body {
+  font-family: "Popins", sans-serif;
+  font-weight: 300;
+  color: var(--color-black);
+  background-color: white;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+html * {
+  -webkit-user-drag: none;
+  -khtml-user-drag: none;
+  -moz-user-drag: none;
+  -o-user-drag: none;
+}
+
+body:not(.home) {
+  margin-top: var(--height-header--mobile);
+
+  @media only screen and (min-width: $breakpoint-nav--desktop) {
+    margin-top: var(--height-header--desktop);
+  }
+}
+
+body.single-nemovitost {
+  margin-top: unset;
+}
+
+#wrapper {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+
+  #footer {
+    margin-top: auto;
+  }
+}
+
+a {
+  color: var(--color-dark-blue);
+  text-decoration: underline;
+  font-weight: 400;
+
+  &:hover,
+  &:focus {
+    text-decoration: none;
+  }
+}
+
+.mt-20px {
+  margin-top: 20px !important;
+}

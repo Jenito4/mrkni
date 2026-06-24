@@ -1,0 +1,17 @@
+{
+	"$schema": "https://json.schemastore.org/block.json",
+	"apiVersion": 2,
+	"name": "webwings-blocks/wwb-reviews-finance",
+	"version": "1.0.0",
+	"title": "Reference - finance",
+	"category": "wwb-category",
+	"icon": "excerpt-view",
+	"description": "Blok zobrazující reference financí vyplněné v nastavení.",
+	"supports": {
+		"html": false
+	},
+	"textdomain": "wwb-reviews-finance",
+	"editorScript": "file:./build/index.js",
+	"editorStyle": "file:./build/index.css",
+	"style": "file:./build/style-index.css"
+}

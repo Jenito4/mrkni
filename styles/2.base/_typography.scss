@@ -1,0 +1,242 @@
+// Taken from tailwind typography 0.4.1 "prose class" and edited
+
+html {
+  font-size: 16px;
+  line-height: 1.75;
+  scroll-padding-top: 100px;
+}
+
+a {
+  text-decoration: underline;
+  font-weight: 300;
+  text-underline-position: under;
+}
+
+strong,
+b {
+  font-weight: 700;
+}
+
+ul {
+  padding-left: 19px;
+  list-style: disc;
+
+  li::marker {
+    color: var(--color-dark-blue);
+  }
+}
+
+ol {
+  list-style-type: none;
+  counter-reset: numList;
+  margin-left: 12px;
+}
+
+ol li {
+  margin-bottom: 25px;
+  padding-left: 53px;
+  position: relative;
+  padding-top: 3px;
+}
+
+ol li::before {
+  counter-increment: numList;
+  content: counter(numList);
+  background-color: var(--color-dark-blue);
+  align-items: center;
+  justify-content: center;
+  color: white;
+  display: inline-flex;
+  border-radius: 100%;
+  width: 35px;
+  height: 35px;
+  margin-right: 12px;
+  font-weight: 500;
+  font-family: 'Popins', sans-serif;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+blockquote {
+  font-weight: 500;
+  font-style: italic;
+  border-left-width: 0.25rem;
+  border-left-color: #e5e7eb;
+  quotes: "\201C""\201D""\2018""\2019";
+  margin-top: 1.6em;
+  margin-bottom: 1.6em;
+  padding-left: 1em;
+}
+
+blockquote p:first-of-type::before {
+  content: open-quote;
+}
+
+blockquote p:last-of-type::after {
+  content: close-quote;
+}
+
+h1 {
+  font-weight: 500;
+  font-size: 2.25em;
+  margin-top: 0;
+  margin-bottom: 1.25em;
+  line-height: 1.1111111;
+}
+
+h2 {
+  font-weight: 500;
+  font-size: 1.5em;
+  margin-top: 2em;
+  margin-bottom: 1.25em;
+  line-height: 1.3333333;
+}
+
+h3 {
+  font-weight: 500;
+  font-size: 1.25em;
+  margin-top: 1.6em;
+  margin-bottom: 1.25em;
+  line-height: 1.6;
+}
+
+h4 {
+  font-weight: 500;
+  margin-top: 1.5em;
+  margin-bottom: 1.25em;
+  line-height: 1.5;
+}
+
+table {
+  width: 100%;
+  table-layout: auto;
+  text-align: left;
+  margin-top: 2em;
+  margin-bottom: 2em;
+  font-size: 0.875em;
+  line-height: 1.7142857;
+}
+
+thead {
+  font-weight: 500;
+  border-bottom-width: 1px;
+  border-bottom-color: #d1d5db;
+}
+
+thead th {
+  vertical-align: bottom;
+  padding-right: 0.5714286em;
+  padding-bottom: 0.5714286em;
+  padding-left: 0.5714286em;
+}
+
+tbody tr {
+  border-bottom-width: 1px;
+  border-bottom-color: #e5e7eb;
+}
+
+tbody tr:last-child {
+  border-bottom-width: 0;
+}
+
+tbody td {
+  vertical-align: top;
+  padding-top: 0.5714286em;
+  padding-right: 0.5714286em;
+  padding-bottom: 0.5714286em;
+  padding-left: 0.5714286em;
+}
+
+p {
+  margin-top: 1.25em;
+  margin-bottom: 1.25em;
+}
+
+hr + * {
+  margin-top: 0;
+}
+
+h2 + * {
+  margin-top: 0;
+}
+
+h3 + * {
+  margin-top: 0;
+}
+
+h4 + * {
+  margin-top: 0;
+}
+
+thead th:first-child {
+  padding-left: 0;
+}
+
+thead th:last-child {
+  padding-right: 0;
+}
+
+tbody td:first-child {
+  padding-left: 0;
+}
+
+tbody td:last-child {
+  padding-right: 0;
+}
+
+sup {
+  color: var(--color-red);
+}
+
+h1,
+h2.has-text-align-center,
+.wwp_partners h3 {
+  display: table;
+  margin-left: auto;
+  margin-right: auto;
+
+  &:after {
+    background-color: var(--color-dark-blue);
+    bottom: -10px;
+    height: 1px;
+    width: 90%;
+    position: relative;
+    content: "";
+    display: block;
+    margin: auto;
+  }
+}
+
+.estate__title h1:after {
+  background-color: var(--color-white);
+}
+
+h2 {
+  display: table;
+  margin-left: 0;
+
+  &:after {
+    background-color: var(--color-dark-blue);
+    bottom: -10px;
+    height: 1px;
+    width: 90%;
+    position: relative;
+    content: "";
+    display: block;
+    margin-left: 0;
+  }
+}
+
+.wwb-nemovitosti-slider__title h3:after,
+.estate__maklerNotNiceText h3:after,
+.wwb-makler__name:after,
+.wwb-makler__role:after,
+.estate__title h3:after,
+.wwb-hero__left h1:after {
+  display: none;
+}
+
+strong {
+  font-weight: 500;
+}

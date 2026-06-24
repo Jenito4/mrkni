@@ -1,0 +1,246 @@
+//@import '../../node_modules/@vueform/slider/themes/default';
+//@import '../../node_modules/vue-select/src/scss/vue-select';
+
+#hypoCalc {
+  background: white;
+  font-family: "Poppins", sans-serif;
+  box-shadow: 0 10px 20px rgb(0 0 0 / 19%), 0 6px 6px rgb(0 0 0 / 23%);
+  width: 950px;
+  margin: 0 auto;
+  max-width: 100%;
+
+  input[type="text"] {
+    padding: 7px 40px 7px 15px;
+    width: 248px;
+    -moz-appearance: textfield;
+    border: none !important;
+
+    &::-webkit-outer-spin-button,
+    &::-webkit-inner-spin-button {
+      -webkit-appearance: none;
+      margin: 0;
+    }
+  }
+
+  .slider-tooltip {
+    font-weight: 400;
+    border: 1px solid var(--color-dark-blue);
+    background: var(--color-dark-blue);
+    padding: 0 4px;
+    font-size: 13px !important;
+  }
+
+  .slider-connect {
+    background: #45596e;
+  }
+}
+
+.hypoCalc__container {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  flex-wrap: wrap;
+  font-family: "Poppins", sans-serif;
+
+  @media only screen and (min-width: 1100px) {
+    width: 1000px;
+    margin: auto;
+  }
+}
+
+.hypoCalc__left {
+  width: 100%;
+  max-width: 650px;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 30px 5px;
+  margin: auto;
+  background: var(--color-white);
+
+  @media only screen and (min-width: 890px) {
+    padding: 20px 20px;
+  }
+}
+
+.hypoCalc__addPrice {
+  cursor: pointer;
+  width: 21px;
+  height: 21px;
+  background-color: #e3e3e3;
+  position: absolute;
+  top: 0;
+  right: 0;
+  border: 1px solid #cdcdcd;
+  border-top: 0;
+  border-right: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: 500;
+  font-size: 12px;
+  color: #787878;
+
+  &:hover,
+  &:focus {
+    background-color: #dadada;
+  }
+}
+
+.hypoCalc__lowerPrice {
+  cursor: pointer;
+  width: 21px;
+  height: 21px;
+  background-color: #e3e3e3;
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  border: 1px solid #cdcdcd;
+  border-bottom: 0;
+  border-right: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: 500;
+  font-size: 16px;
+  color: #787878;
+
+  &:hover,
+  &:focus {
+    background-color: #dadada;
+  }
+}
+
+.hypoCalc__line {
+  display: flex;
+  flex-wrap: wrap;
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+
+  @media only screen and (min-width: 890px) {
+    justify-content: flex-start;
+    text-align: left;
+  }
+
+  &:first-child {
+    margin-top: -20px;
+  }
+}
+
+.hypoCalc__input {
+  position: relative;
+  width: 250px;
+  max-width: 100%;
+  border: 1px solid rgba(60, 60, 60, 0.26);
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.hypoCalc__inputSlider {
+  width: 250px;
+  max-width: 100%;
+  margin-top: 27px;
+  margin-bottom: 23px;
+}
+
+.hypoCalc__inputSelect {
+  width: 250px;
+  max-width: 100%;
+}
+
+.hypoCalc__inputWrapper {
+  margin-top: 20px;
+  margin-left: 10px;
+  margin-right: 10px;
+
+  @media only screen and (min-width: 890px) {
+    margin-left: 0;
+    margin-right: 0;
+    width: 50%;
+    padding-right: 20px;
+    padding-left: 20px;
+  }
+
+  label {
+    display: block;
+    margin-bottom: 0;
+  }
+}
+
+.hypoCalc__inputWrapperFull {
+  width: 100%;
+}
+
+.hypoCalc__title {
+  width: 100%;
+  font-weight: 600;
+  font-size: 1.1rem;
+  text-align: center;
+}
+
+.vs__dropdown-toggle {
+  padding: 7px 10px 7px 7px;
+  width: 250px;
+}
+
+.vs__selected {
+  font-weight: 400;
+}
+
+.hypoCalc__checkbox {
+  display: flex;
+  align-items: center;
+
+  label {
+    margin: 0 0 0 15px;
+  }
+}
+
+.hypoCalc__inputWrapperBtn {
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+}
+
+.hypoCalc__text {
+  font-size: 0.9rem;
+  font-style: italic;
+  font-weight: 400;
+  line-height: 1.55;
+  margin: 16px auto 0;
+  max-width: 100%;
+  padding: 7px 15px;
+  text-align: center;
+  width: 854px;
+  color: grey;
+}
+
+.hypoCalc__button-container {
+  justify-content: center;
+
+  .hypoCalc__inputWrapper {
+    justify-content: center;
+  }
+}
+
+.hypoCalc__result {
+  width: 100%;
+  margin-top: 0.5rem;
+  margin-bottom: 0rem;
+}
+.hypoCalc__result .hypoCalc__resultLabel {
+  margin-bottom: 0rem;
+  text-align: center;
+}
+.hypoCalc__result .hypoCalc__resultValue {
+  display: block;
+  text-align: center;
+  font-weight: 600;
+  font-size: 1.2rem;
+}
+.hypoCalc__result .hypoCalc__resultValue em {
+  color: #999;
+  font-weight: 100;
+}

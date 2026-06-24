@@ -1,0 +1,18 @@
+// Text
+$nav__link-color: var(--color-white);
+$nav__link-color--hover: #0082d7;
+
+// Background
+$nav__mobile--background: linear-gradient(90deg, rgba(0, 36, 76, 1) 0%, rgba(2, 27, 56, 1) 100%);
+$nav__sub-menu--desktop-background: white;
+$nav__sub-menu--background: #f9f9f9;
+
+@import 'default'; // default styles
+
+// Desktop
+@import 'desktop/main-items';
+@import 'desktop/sub-menu';
+
+// Mobile
+@import 'mobile/main-items';
+@import 'mobile/sub-menu';

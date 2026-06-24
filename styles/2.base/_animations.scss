@@ -1,0 +1,27 @@
+#main {
+  & > *:not(:first-child):not(.wp-block-webwings-blocks-wwb-hero) {
+    animation: fadeIn 0.5s ease-in forwards;
+  }
+
+  & > .uagb-section__inner-wrap {
+    opacity: 0;
+  }
+}
+
+[data-aos=fade-up] {
+  transform: translate3d(0, 30px, 0);
+}
+
+[data-aos=flip-down] {
+  transform: perspective(2500px) rotateX(50deg);
+}
+
+[data-aos=fade-right] {
+  transform: translate3d(-70px, 0, 0);
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+

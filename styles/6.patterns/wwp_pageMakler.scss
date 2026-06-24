@@ -1,0 +1,170 @@
+.wwp_pageMakler {
+  @media only screen and (max-width: 888px) {
+    .wp-block-columns {
+      flex-direction: column;
+    }
+
+    .wp-block-column {
+      width: 100%;
+      margin: 0 !important;
+
+      &:first-child {
+        padding-top: 0 !important;
+
+        h2 {
+          margin-top: 0 !important;
+        }
+      }
+    }
+
+    img {
+      transform: none !important;
+    }
+  }
+
+  figure {
+    height: 100%;
+    padding-right: 10px;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transform: rotate(356deg);
+      border: solid white 11px;
+      box-shadow: 0 3px 10px rgb(0 0 0 / 0.2);
+    }
+
+    @media only screen and (min-width: 320px) and (max-width: 888px) {
+      padding-right: 0;
+    }
+  }
+
+  .wp-block-columns {
+    margin-top: 20px;
+  }
+
+  h2 {
+    margin-top: 4rem !important;
+    font-weight: 600;
+  }
+
+  .has-text-align-center {
+    text-align: center;
+    margin-top: 12px;
+  }
+
+  .wwp_pageMakler__buttons {
+    @media only screen and (min-width: 320px) and (max-width: 781px) {
+      flex-direction: column;
+
+      .wp-block-column {
+        margin: 0 !important;
+        padding: 0 !important;
+      }
+    }
+
+    @media only screen and (max-width: 888px) {
+      flex-direction: row;
+
+      .wp-block-column {
+        margin: 0 !important;
+        padding: 0 !important;
+      }
+    }
+  }
+}
+
+.wwp_meating_pannel {
+  background: url(data:image/jpeg;base64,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) no-repeat;
+  background-position: right;
+  background-color: #013773;
+}
+
+.wwp_pageMakler_revert {
+  @media only screen and (max-width: 888px) {
+    .wp-block-columns {
+      flex-direction: column;
+    }
+
+    .wp-block-column {
+      width: 100%;
+      margin: 0 !important;
+
+      &:last-child {
+        padding-top: 0 !important;
+
+        h3 {
+          margin-top: 0 !important;
+        }
+      }
+    }
+
+    img {
+      transform: none !important;
+    }
+  }
+
+  figure {
+    height: 100%;
+    padding-left: 10px;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transform: rotate(5deg);
+      border: solid white 11px;
+      box-shadow: 0 3px 10px rgb(0 0 0 / 0.2);
+    }
+
+    @media only screen and (min-width: 320px) and (max-width: 888px) {
+      padding-left: 0;
+    }
+  }
+
+  @media only screen and (max-width: 888px) {
+    .wp-block-column {
+      &:first-child {
+        order: 1;
+      }
+
+      &:last-child {
+        order: 0;
+      }
+    }
+  }
+}
+
+.wwp_pageMakler_gallery {
+  @media only screen and (max-width: 888px) {
+    .wp-block-columns {
+      flex-direction: column;
+    }
+
+    .wp-block-column {
+      width: 100%;
+      margin: 0 !important;
+
+      &:last-child {
+        padding-top: 0 !important;
+
+        h3 {
+          margin-top: 0 !important;
+        }
+      }
+    }
+  }
+
+  figure {
+    height: 100%;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border: solid white 7px;
+      box-shadow: 0 3px 10px rgb(0 0 0 / 0.2);
+    }
+  }
+}

@@ -1,0 +1,40 @@
+.wwp_price-estimation form {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.estimation {
+  margin-left: unset;
+
+  & > label {
+    padding-left: unset;
+  }
+}
+
+.reason-of-price-estimation > textarea,
+.type-of-property >textarea {
+  height: 6em;
+}
+
+.wwp_price-estimation-list-containers {
+  @media only screen and (min-width: 977px) {
+    & .wp-block-columns {
+      gap: 60px;
+      margin-left: 100px;
+      margin-right: 100px;
+    }
+  }
+}
+
+.price-estimation-list {
+  margin-top: auto;
+  margin-bottom: auto;
+
+  & > div {
+    margin-bottom: 10px;
+  }
+
+  & .uagb-ifb-desc {
+    margin-top: .8em;
+  }
+}

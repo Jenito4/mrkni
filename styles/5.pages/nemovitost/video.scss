@@ -1,0 +1,68 @@
+#estate__video {
+  display: flex;
+  max-width: 100%;
+  align-items: center;
+  flex-direction: column;
+  margin: 40px auto 20px;
+
+  @media only screen and (min-width: 768px) {
+    max-width: 85%;
+  }
+
+  iframe {
+    width: 100%;
+    aspect-ratio: 16/9;
+    height: auto;
+  }
+
+  .estate__video_left {
+    width: 100%;
+    margin: unset !important;
+  }
+}
+
+#estate__video.half {
+  display: flex;
+  max-width: 100%;
+  align-items: center;
+  flex-direction: column;
+  margin: 40px 0 40px;
+  gap: 1rem;
+
+  @media only screen and (min-width: 768px) {
+    flex-direction: row;
+  }
+
+  .estate__video_left,
+  .estate__video_right {
+    width: 100%;
+
+    @media only screen and (min-width: 768px) {
+      width: 50%;
+    }
+  }
+}
+
+.single-nemovitost #estate__video.half {
+  display: flex;
+  max-width: 100%;
+	width: 100%;
+	align-items: center;
+	flex-direction: column;
+  margin: 40px auto;
+  gap: 1rem;
+
+  @media only screen and (min-width: 1200px) {
+    flex-direction: row !important;
+  }
+
+  .estate__video_left,
+  .estate__video_right {
+    width: 100%;
+		display: contents;
+
+    @media only screen and (min-width: theme('screens.md')) {
+      width: 50%;
+    }
+  }
+}

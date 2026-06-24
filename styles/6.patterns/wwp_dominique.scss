@@ -1,0 +1,42 @@
+.wwp_dominique {
+  margin: 0;
+
+  @media only screen and (min-width: 600px) {
+    height: 100%;
+  }
+
+  @media only screen and (max-width: 1123px) {
+    display: flex;
+    flex-direction: column;
+
+    img {
+      width: 150px;
+      margin-bottom: 0 !important;
+    }
+
+    figure {
+      margin-bottom: 0 !important;
+    }
+
+    & > .wp-block-column:first-child {
+      flex-basis: 0 !important;
+    }
+  }
+}
+
+.wwp_dominique__title {
+  strong {
+    font-weight: 700;
+    color: var(--color-dark-blue);
+    font-size: 1.15rem;
+  }
+
+  a {
+    text-decoration: none;
+    color: black;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+}

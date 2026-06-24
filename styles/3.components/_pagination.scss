@@ -1,0 +1,158 @@
+.pagination {
+  margin-bottom: 80px;
+  margin-top: 50px;
+
+  .nav-links {
+    text-align: center;
+  }
+}
+
+.page-numbers {
+  padding: 7px 9px;
+  display: inline-block;
+  text-decoration: none;
+  color: var(--color-dark-blue);
+  font-family: 'Poppins', sans-serif;
+
+  &:not(.next):not(.prev):not(.current):not(.inactive) {
+    &:hover,
+    &:focus {
+      color: var(--color-dark-blue) !important;
+    }
+  }
+
+  &.current {
+    font-weight: 700;
+    color: var(--color-dark-blue);
+  }
+
+  &.next {
+    margin-left: 15px;
+    padding: 6px 30px 6px 25px;
+
+    &::after {
+      content: "";
+      display: inline-block;
+      width: 8px;
+      height: 8px;
+      background-image: url('/images/chevron.svg');
+      background-size: 14px 14px;
+      background-repeat: no-repeat;
+      background-position: 50%;
+      transform: translateY(-50%);
+      position: absolute;
+      right: 9px;
+      top: 50%;
+    }
+  }
+
+  &.prev {
+    margin-right: 15px;
+    padding: 6px 25px 6px 30px;
+
+    &::before {
+      content: "";
+      display: inline-block;
+      width: 8px;
+      height: 8px;
+      background-image: url('/images/chevron.svg');
+      background-size: 14px 14px;
+      background-repeat: no-repeat;
+      background-position: 50%;
+      transform: rotate(
+          180deg) translateY(50%);
+      position: absolute;
+      left: 9px;
+      top: 50%;
+    }
+  }
+
+  &.next,
+  &.prev {
+    position: relative;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    text-decoration: none;
+    color: white !important;
+    border: 1px solid;
+    border-color: var(--color-dark-blue);
+    border-radius: 2px;
+    outline: none !important;
+    background-color: var(--color-dark-blue);
+    box-shadow: none !important;
+    margin-right: 15px;
+    margin-left: 15px;
+
+    &:not(.inactive) {
+      &:hover,
+      &:focus {
+        opacity: 0.8;
+      }
+    }
+
+    &.inactive {
+      cursor: default;
+      opacity: 0.3 !important;
+    }
+  }
+}
+
+.paginationDesktop {
+  display: block;
+}
+
+.paginationMobile {
+  @media only screen and (min-width: 768px) {
+    display: none;
+  }
+
+  .page-numbers.next {
+    min-width: 140px;
+    padding: 6px 9px 6px 9px;
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    transform: translateY(100%);
+    width: 44%;
+
+    @media only screen and (min-width: 420px) {
+      width: auto;
+    }
+
+    &::after {
+      display: none;
+    }
+  }
+
+  .page-numbers.prev {
+    min-width: 140px;
+    padding: 6px 9px 6px 9px;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    transform: translateY(100%);
+    width: 44%;
+
+    @media only screen and (min-width: 420px) {
+      width: auto;
+    }
+
+    &::before {
+      display: none;
+    }
+  }
+
+  .page-numbers {
+    padding: 7px 16px;
+  }
+
+  .nav-links {
+    position: relative;
+  }
+}
+
+.yith-infs-loader img {
+	height: 25px;
+	width: 25px;
+}

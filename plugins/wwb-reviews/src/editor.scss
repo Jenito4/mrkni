@@ -1,0 +1,26 @@
+/**
+ * The following styles get applied inside the editor only.
+ *
+ * Replace them with your own styles or remove the file completely.
+ */
+
+//.wp-block-webwings-blocks-wwb-reviews {
+//	border: 1px dotted #f00;
+//}
+
+.wwb-reviews {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.wwb-reviews__review {
+  position: relative !important;
+  top: auto !important;
+  left: auto !important;
+  right: auto !important;
+
+  &:nth-child(n + 3) {
+	display: none;
+  }
+}
+

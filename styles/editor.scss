@@ -1,0 +1,25 @@
+@import "1.abstracts/variables";
+
+.block-editor-block-list__layout {
+  @apply font-sans;
+
+  //@import '2.base/headings';
+  @import "3.components/buttons";
+}
+
+.wp-block {
+  @apply max-w-screen-xl;
+
+  &.editor-post-title__block .editor-post-title__input {
+    @apply font-sans #{!important};
+  }
+}
+
+.wp-block-buttons .wp-block-button {
+  &.is-style-btn__link--white,
+  &.is-style-btn__link {
+    display: inline-block;
+  }
+}
+
+

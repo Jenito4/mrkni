@@ -1,0 +1,17 @@
+{
+	"$schema": "https://json.schemastore.org/block.json",
+	"apiVersion": 2,
+	"name": "webwings-blocks/wwb-services",
+	"version": "1.0.0",
+	"title": "Služby - přehled",
+	"category": "wwb-category",
+	"icon": "admin-users",
+	"description": "Zobrazení všech služeb.",
+	"supports": {
+		"html": false
+	},
+	"textdomain": "wwb-services",
+	"editorScript": "file:./build/index.js",
+	"editorStyle": "file:./build/index.css",
+	"style": "file:./build/style-index.css"
+}

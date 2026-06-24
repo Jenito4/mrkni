@@ -1,0 +1,299 @@
+#estate__intro {
+  width: 100%;
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  overflow: hidden;
+  flex-direction: column;
+
+  &.noPhoto {
+    height: auto !important;
+    background-color: #e0f2ff;
+    min-height: 190px !important;
+
+    @media only screen and (min-width: 768px) {
+      min-height: 272px !important;
+    }
+  }
+
+  @media only screen and (min-width: 320px) {
+    flex-direction: row;
+    height: 100vh;
+  }
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+
+    @media only screen and (max-width: 767px) {
+      height: 100vh;
+    }
+
+    @media only screen and (min-width: 320px) {
+      position: absolute;
+      top: 0;
+      left: 0;
+    }
+  }
+
+  .estate__title {
+    position: relative;
+    border-radius: 10px;
+    text-align: center;
+    margin-bottom: 0;
+    padding: 33px 20px;
+
+    @media only screen and (min-width: 500px) {
+      margin-bottom: unset;
+      padding: 40px 20px;
+      margin-bottom: 15px;
+      margin-top: 15px;
+      padding: 13px 20px;
+    }
+
+    @media only screen and (min-width: 768px) {
+      padding: 46px 46px 64px;
+    }    
+
+    @media only screen and (min-width: 1124px) {
+      text-align: left;
+    }
+
+    h1 {
+      color: var(--color-white);
+      margin-bottom: 0;
+      font-size: 1.5em;
+      font-weight: 500;
+
+      @media only screen and (min-width: 1124px) {
+        font-size: 2.25em;
+      }
+    }
+  }
+
+  .estate__menu {
+    background-color: rgb(255 255 255 / 80%);
+    border-radius: 10px;
+    margin-bottom: 25px;
+
+    @media only screen and (min-width: 768px) {
+      display: flex;
+      text-align: left;
+    }
+
+    a {
+      padding: 10px 20px;
+      height: 100%;
+      width: auto;
+      display: block;
+      text-decoration: none;
+      color: black;
+      font-weight: 500;
+      font-size: 1rem;
+
+      @media only screen and (min-width: 1124px) {
+        padding: 13px 30px;
+        font-size: 1.1rem;
+      }
+
+      &:hover {
+        background-color: rgb(255 255 255 / 65%);
+
+        &:first-child {
+          border-radius: 10px 0 0 10px;
+        }
+
+        &:last-child {
+          border-radius: 0 10px 10px 0;
+        }
+      }
+    }
+  }
+
+  .estate__status {
+    position: absolute;
+    background-color: var(--color-dark-blue);
+    padding: 2px 16px;
+    color: white;
+    font-weight: 700;
+    border-radius: 6px;
+    font-size: 14px;
+    text-transform: capitalize;
+    top: -42px;
+    left: 0;
+    min-width: 120px;
+    text-align: center;
+
+    @media only screen and (min-width: 320px) {
+      top: -36px;
+    }
+
+    @media only screen and (min-width: 768px) {
+      transform: rotate(16deg);
+      font-size: 18px;
+      top: -21px;
+      left: auto;
+      right: -18px;
+    }
+
+    &.estate__status--prodej {
+      background: var(--color-blue);
+    }
+
+    &.estate__status--pronajem {
+      background: var(--color-dark-blue);
+    }
+  }
+}
+
+.estate__introContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0 15px;
+  max-width: 100%;
+
+  top: 50%;
+  transform: translate(-50%, -50%);
+  position: absolute;
+  left: 50%;
+  width: 100%;
+
+  @media only screen and (min-width: 320px) {
+    margin-bottom: 100px;
+  }
+
+  &:before {
+    display: block;
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    content: "";
+    opacity: .4;
+    background: var(--color-dark-blue);
+  }
+}
+
+.estate__imageContainer {
+  @media only screen and (max-width: 320px) {
+    position: relative;
+  }
+}
+
+.estate__imageContainer img {
+  width: 100%;
+
+  @media only screen and (min-width: 768px) {
+    animation: move 40s ease;
+    -ms-animation: move 40s ease;
+    -webkit-animation: move 40s ease;
+    -moz-animation: move 40s ease;
+    position: absolute;
+  }
+}
+
+@-webkit-keyframes move {
+  0% {
+    -webkit-transform-origin: bottom left;
+    -moz-transform-origin: bottom left;
+    -ms-transform-origin: bottom left;
+    -o-transform-origin: bottom left;
+    transform-origin: bottom left;
+    transform: scale(1.0);
+    -ms-transform: scale(1.0);
+    /* IE 9 */
+
+    -webkit-transform: scale(1.0);
+    /* Safari and Chrome */
+
+    -o-transform: scale(1.0);
+    /* Opera */
+
+    -moz-transform: scale(1.0);
+    /* Firefox */
+  }
+  100% {
+    transform: scale(1.2);
+    -ms-transform: scale(1.2);
+    /* IE 9 */
+
+    -webkit-transform: scale(1.2);
+    /* Safari and Chrome */
+
+    -o-transform: scale(1.2);
+    /* Opera */
+
+    -moz-transform: scale(1.2);
+    /* Firefox */
+  }
+}
+
+
+.estate__menu-makler {
+  position: sticky;
+  bottom: 15%;
+  z-index: 1000;
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+  background: var(--color-dark-blue);
+  opacity: .9;
+  padding: 10px;
+  border-bottom: 1px solid var(--color-white);
+
+  @media only screen and (min-width: 768px) and (max-width: 1299px){
+    bottom: 28%;
+  }
+
+  @media only screen and (min-width: 1300px) {
+    bottom: 25%;
+  }
+
+  a {
+    padding: 10px 20px;
+    height: 100%;
+    width: auto;
+    display: block;
+    text-decoration: none;
+    color: var(--color-white);
+    font-weight: 500;
+    font-size: 1rem;
+
+    @media only screen and (max-width: 767px) {
+      padding: unset;
+    }
+
+    @media only screen and (min-width: 1124px) {
+      padding: 5px 30px;
+      font-size: 1.1rem;
+    }
+
+    &:hover,
+    &:focus {
+      &:after {
+        background-color: var(--color-white);
+        bottom: -5px;
+        height: 1px;
+        width: 90%;
+        position: relative;
+        content: "";
+        display: block;
+        margin: auto;
+      }
+    }
+
+    &:after {
+      background-color: var(--color-dark-blue);
+      bottom: -5px;
+      height: 1px;
+      width: 90%;
+      position: relative;
+      content: "";
+      display: block;
+      margin: auto;
+    }
+  }
+}

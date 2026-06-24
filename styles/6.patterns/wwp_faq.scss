@@ -1,0 +1,46 @@
+.wwp_faq {
+  position: relative;
+  padding-bottom: 50px;
+
+  .wp-block-group__inner-container {
+    @media only screen and (min-width: 1124px) {
+      margin-left: 155px;
+      margin-right: 155px;
+    }
+  }
+
+  h3 {
+    font-size: 1rem;
+  }
+}
+
+.wwp_faq__person {
+  position: absolute;
+  left: 0;
+  bottom: -1px;
+  height: 392px;
+  width: auto;
+  z-index: 1;
+  margin-bottom: 0;
+  display: none;
+
+  @media only screen and (min-width: 1124px) {
+    display: block;
+  }
+
+  img {
+    object-fit: contain;
+    display: block;
+    width: auto;
+    height: 100%;
+  }
+}
+
+.wwp_faq__more {
+  margin-bottom: 0;
+  text-align: center;
+
+  @media only screen and (min-width: 384px) {
+    text-align: right;
+  }
+}

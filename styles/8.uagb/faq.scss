@@ -1,0 +1,99 @@
+.wp-block-uagb-faq {
+  @apply shadow-lg;
+
+  .uagb-faq-item {
+    outline: none !important;
+
+    .uagb-faq-icon-wrap {
+      width: auto !important;
+      height: auto !important;
+      display: inline-block !important;
+
+      svg {
+        display: none;
+      }
+
+      &::after {
+        content: "";
+        display: block;
+        width: 20px;
+        height: 20px;
+        background: url("/images/chevron-right.svg");
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+        transform: rotate(90deg);
+        transition: transform 0.23s;
+      }
+    }
+
+    &.uagb-faq-item-active {
+      .uagb-faq-icon-wrap {
+        &::after {
+          transform: rotate(-90deg);
+          transition: transform 0.23s;
+        }
+      }
+    }
+
+    .uagb-icon-active {
+      display: none !important;
+    }
+  }
+
+  .wp-block-uagb-faq-child:not(:last-child) {
+    position: relative;
+
+    &::after {
+      content: "";
+      display: block;
+      border-bottom: 1px solid var(--color-grey);
+      width: 95%;
+      position: absolute;
+      bottom: 0;
+      left: 50%;
+      transform: translate(-50%, -50%);
+    }
+  }
+
+  .uagb-faq-content span {
+    margin-top: 0;
+    margin-bottom: 45px;
+  }
+}
+
+.wp-block-uagb-faq {
+  .wp-block-uagb-faq-child {
+    background: var(--color-white);
+    border-color: var(--color-dark-blue);
+
+    .uagb-faq-questions-button {
+        padding: 20px;
+      }
+
+    .uagb-faq-content {
+      padding: 0 20px 20px 20px;
+
+      em {
+        display: list-item;
+        list-style: disc;
+        font-style: normal;
+        margin-left: 20px;
+        margin-top: -10px;
+        margin-bottom: -10px;
+      }    
+    }
+
+    &::after {
+      display: none !important;
+    }
+  }
+}
+
+.chci-prodat {
+  .uagb-faq-icon-wrap {
+      &::after {
+        background: url("/images/chevron-right-dark-blue.svg") !important;
+      }
+    }
+}

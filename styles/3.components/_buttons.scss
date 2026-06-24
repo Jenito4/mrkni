@@ -1,0 +1,306 @@
+@mixin btn--blue {
+  cursor: pointer;
+  color: var(--color-dark-blue);
+  border: 1px solid var(--color-dark-blue);
+  font-weight: 500;
+  background-color: transparent;
+  padding: 10px 1.65rem!important;
+  //box-shadow: 0px 10px 14px -7px rgba(0, 0, 0, 0.3);
+
+  &:hover,
+  &:focus {
+    background-color: var(--color-dark-blue);
+    color: white;
+  }
+}
+
+@mixin btn--blueInverted {
+  cursor: pointer;
+  color: white;
+  border: 1px solid var(--color-dark-blue);
+  font-weight: 500;
+  background-color: var(--color-dark-blue);
+  padding: 10px 1.65rem!important;
+  opacity: 1;
+  transition: opacity .25s ease;
+
+  &:hover,
+  &:focus {
+    opacity: 0.9;
+    transition: opacity .25s ease;
+  }
+}
+
+@mixin btn--red {
+  cursor: pointer;
+  color: var(--color-white);
+  font-weight: 500;
+  background: linear-gradient(90deg, #90060c 0%, #ec0529 100%);
+  padding: 10px 1.65rem!important;
+
+  &:hover,
+  &:focus {
+    background: linear-gradient(90deg, #90060c 0%, #ec0529 100%);
+    color: white;
+  }
+}
+
+@mixin btn--white {
+  cursor: pointer;
+  color: var(--color-white);
+  border: 1px solid var(--color-white);
+  font-weight: 500;
+  background-color: transparent;
+  padding: 10px 1.65rem!important;
+
+  &:hover,
+  &:focus {
+    background-color: var(--color-white);
+    border: 1px solid var(--color-white);
+    color: var(--color-dark-blue);
+  }
+}
+
+@mixin btn--white--inverted {
+  cursor: pointer;
+  color: var(--color-dark-blue);
+  border: 1px solid var(--color-white);
+  font-weight: 500;
+  background-color: white;
+  opacity: 1 !important;
+  transition: opacity .25s ease;
+  padding: 10px 1.65rem!important;
+
+  &:hover,
+  &:focus {
+    opacity: 0.9 !important;
+    transition: opacity .25s ease;
+  }
+}
+
+@mixin btn--link {
+  color: var(--color-dark-blue);
+  text-decoration: underline;
+  font-weight: 500;
+  font-size: 1rem;
+  padding: 10px 1.65rem!important;
+  background-color: transparent !important;
+
+  @media only screen and (min-width: 992px) {
+    padding: 0 15px !important;
+  }
+
+  &:hover,
+  &:focus {
+    color: var(--color-dark-blue);
+    text-decoration: none !important;
+  }
+}
+
+@mixin btn--linkWhite {
+  color: var(--color-white);
+  text-decoration: underline;
+  font-weight: 500;
+  font-size: 1rem;
+  padding: 10px 1.65rem!important;
+  background-color: transparent !important;
+
+  @media only screen and (min-width: 992px) {
+    padding: 0 15px !important;
+  }
+
+  &:hover,
+  &:focus {
+    color: var(--color-white);
+    text-decoration: none !important;
+  }
+}
+
+@mixin btn--darkBlueSmaller {
+  color: var(--color-dark-blue);
+  border: 1px solid var(--color-dark-blue);
+  font-weight: 500;
+  background-color: transparent;
+  padding: 10px 1.65rem!important;
+  font-size: 1rem;
+
+  &:hover,
+  &:focus {
+    background-color: var(--color-dark-blue);
+    color: white;
+  }
+}
+
+@mixin btn--darkBlue {
+  color: var(--color-dark-blue);
+  border: 1px solid var(--color-dark-blue);
+  font-weight: 500;
+  background-color: transparent;
+  padding: 10px 1.65rem!important;
+  opacity: 1;
+  transition: opacity .25s ease;
+
+  &:hover,
+  &:focus {
+    background-color: var(--color-dark-blue);
+    color: white;
+    opacity: 0.9;
+    transition: opacity .25s ease;
+  }
+}
+
+@mixin btn--darkBlueInverted {
+  border: 1px solid var(--color-dark-blue);
+  font-weight: 500;
+  padding: 10px 1.65rem!important;
+  background-color: var(--color-dark-blue);
+  color: white;
+  opacity: 1;
+  transition: opacity .25s ease;
+
+  &:hover,
+  &:focus {
+    opacity: 0.9;
+    transition: opacity .25s ease;
+  }
+}
+
+.wp-block-buttons {
+  .wp-block-button__link {
+    font-size: 1em;
+    font-family: 'Poppins', sans-serif !important;
+
+    @media only screen and (min-width: 768px) {
+      font-size: 1.125em;
+    }
+  }
+
+  .wp-block-button.is-style-btn__link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    .wp-block-button__link {
+      @include btn--link;
+    }
+  }
+
+  .wp-block-button.is-style-btn__link--white {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    .wp-block-button__link {
+      @include btn--linkWhite;
+    }
+  }
+
+  .wp-block-button.is-style-btn--darkBlue {
+    .wp-block-button__link {
+      @include btn--darkBlue;
+    }
+  }
+
+  .wp-block-button.is-style-btn--blue {
+    .wp-block-button__link {
+      @include btn--blue;
+    }
+  }
+
+  .wp-block-button.is-style-btn--blueInverted {
+    .wp-block-button__link {
+      @include btn--blueInverted;
+    }
+  }
+
+  .wp-block-button.is-style-btn--white {
+    .wp-block-button__link {
+      @include btn--white;
+    }
+  }
+
+  .wp-block-button.is-style-btn--whiteInverted {
+    .wp-block-button__link {
+      @include btn--white--inverted;
+    }
+  }
+
+  .wp-block-button.is-style-btn--darkBlueInverted {
+    .wp-block-button__link {
+      @include btn--darkBlueInverted;
+    }
+  }
+
+  .wp-block-button.is-style-btn--darkBlueSmaller {
+    .wp-block-button__link {
+      @include btn--darkBlueSmaller;
+    }
+  }
+}
+
+.btn--darkBlue {
+  text-decoration: none !important;
+
+  @include btn--darkBlue;
+}
+
+.btn--blue {
+  text-decoration: none !important;
+
+  @include btn--blue;
+}
+
+.btn--blueBigger {
+  text-decoration: none !important;
+  padding: 0.55rem 1.3rem !important;
+
+  @include btn--blue;
+}
+
+.btn--white {
+  text-decoration: none !important;
+
+  @include btn--white;
+}
+
+.btn--white--inverted {
+  text-decoration: none !important;
+
+  @include btn--white--inverted;
+}
+
+.btn--red {
+  text-decoration: none !important;
+
+  @include btn--red;
+}
+
+.btn--link {
+  @include btn--link;
+}
+
+.btn--linkWhite {
+  @include btn--linkWhite;
+}
+
+.btn--darkBlueInverted {
+  text-decoration: none !important;
+
+  @include btn--darkBlueInverted;
+}
+
+.btn--darkBlueSmaller {
+  text-decoration: none !important;
+
+  @include btn--darkBlueSmaller;
+}
+
+.btn--blueInverted {
+  text-decoration: none !important;
+
+  @include btn--blueInverted;
+}
+
+.wp-block-button__link {
+  border-radius: unset;
+}

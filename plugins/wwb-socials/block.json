@@ -1,0 +1,17 @@
+{
+	"$schema": "https://json.schemastore.org/block.json",
+	"apiVersion": 2,
+	"name": "webwings-blocks/wwb-socials",
+	"version": "1.0.0",
+	"title": "Sociální sítě",
+	"category": "wwb-category",
+	"icon": "phone",
+	"description": "Blok sociálních sítí společnosti",
+	"supports": {
+		"html": false
+	},
+	"textdomain": "wwb-socials",
+	"editorScript": "file:./build/index.js",
+	"editorStyle": "file:./build/index.css",
+	"style": "file:./build/style-index.css"
+}

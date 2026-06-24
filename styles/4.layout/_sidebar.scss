@@ -1,0 +1,92 @@
+.socialsSidebar {
+  position: fixed;
+  right: 0;
+  bottom: 25%;
+  background-size: cover;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  z-index: 10000;
+  cursor: pointer;
+  text-decoration: none;
+  transition: transform .3s ease-in-out, width .5s ease-in;
+  transform-origin: right center;
+  background: var(--color-dark-blue);
+  border-bottom-left-radius: 35px;
+  border-top-left-radius: 35px;
+  box-shadow: 0px 10px 14px -7px rgba(0, 0, 0, 0.3);
+  padding: 10px 20px;
+  width: 55px;
+
+  svg {
+    width: 40px;
+    height: 40px;
+    margin: auto;
+  }
+
+  #calendarSidebar {
+    bottom: 32.4%;
+    background: var(--color-yellow);
+    width: 80px;
+    height: 80px;
+    display: inline-table;
+    color: var(--color-dark-blue);
+    font-size: 14px;
+    font-weight: 700;
+    text-align: center;
+    padding: 10px;
+    align-items: center;
+
+    @media only screen and (min-width: 320px) and (max-width: 1024px) {
+      height: 60px;
+    }
+  }
+
+  #facebookSidebar {
+    bottom: 26.2%;
+    background: #004DA5FF;
+    padding: 10px;
+  }
+
+  #instagramSidebar {
+    bottom: 20%;
+    background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%,#d6249f 60%,#285AEB 90%);
+    padding: 10px;
+  }
+
+  svg {
+    width: 25px;
+    height: 25px;
+  }
+
+  .wwb-rating__firmy span,
+  .wwb-rating__google span {
+    font-size: 1rem;
+    color: var(--color-white);
+  }
+
+  .wwb-rating__firmy img {
+    height: 30px;
+  }
+
+  .wwb-rating__firmy,
+  .wwb-rating__google {
+    margin: 10px 5px;
+  }
+
+  @media only screen and (max-width: 1000px) {
+    display: none;
+  }
+
+  .socialsSidebar__heading {
+    transform: rotate(270deg);
+    font-weight: 600;
+    margin: 0 -20px 0 -30px;
+    color: var(--color-white);
+  }
+
+  &:hover {
+    width: 210px;
+    transition: width .5s ease-in;
+  }
+}

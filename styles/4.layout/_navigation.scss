@@ -1,0 +1,55 @@
+// Choose between megaMenu or simpleMenu.. Delete/comment the other one
+
+//@import 'navigation/megaMenu/main.scss'; // Need aditional actions in ACF for images and texts to show
+@import 'navigation/simpleMenu/main.scss'; // Simple two level dropdown menu
+
+.navigation__search {
+  display: none;
+
+  @media only screen and (min-width: 640px) {
+    position: fixed;
+    top: 22px;
+    left: 37px;
+  }
+
+  @media only screen and (min-width: 768px) {
+    display: none;
+    position: fixed;
+    top: 35px;
+    left: 37px;
+  }
+
+  svg {
+    width: 20px;
+    height: 20px;
+    fill: white;
+    display: block;
+  }
+}
+
+.header__searchMobile {
+  display: block;
+  position: absolute;
+  top: 19px;
+  right: 70px;
+  z-index: 1000;
+
+  @media only screen and (min-width: 768px) {
+    display: none;
+  }
+
+  svg {
+    width: 20px;
+    height: 20px;
+    fill: white;
+    display: block;
+  }
+}
+
+body.js_menu-active {
+  .navigation__search {
+    @media only screen and (min-width: 768px) {
+      display: block;
+    }
+  }
+}

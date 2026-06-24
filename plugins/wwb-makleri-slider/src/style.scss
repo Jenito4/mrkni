@@ -1,0 +1,215 @@
+/**
+ * The following styles get applied both on the front of your site
+ * and in the editor.
+ *
+ * Replace them with your own styles or remove the file completely.
+ */
+
+.wwb-makleri-slider {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 120px;
+
+  @media only screen and (min-width: 768px) {
+	flex-direction: row;
+  }
+
+  .swiper {
+	width: 202px;
+	height: 278px;
+	margin-top: 32px;
+	margin-left: 58px;
+
+	@media only screen and (min-width: 992px) {
+	  width: 264px;
+	  height: 361px;
+	  margin-top: 42px;
+	  margin-left: 80px;
+	}
+  }
+
+  .swiper-frame {
+	position: relative;
+	min-width: 280px;
+	max-width: 100%;
+	height: 345px;
+	margin: 0 auto;
+	transform: translateX(-24px);
+
+	@media only screen and (min-width: 768px) {
+	  margin: 0 50px 0 0;
+	}
+
+	@media only screen and (min-width: 992px) {
+	  min-width: 370px;
+	  height: 450px;
+	}
+  }
+
+  .swiper-slide {
+	img {
+	  height: 100%;
+	  object-fit: contain;
+	  object-position: bottom;
+	  margin: 0 auto;
+	}
+  }
+}
+
+.wwb-makleri-slide__pagination {
+  bottom: -15px !important;
+  left: 28px !important;
+
+  .swiper-pagination-bullet {
+	width: 16px !important;
+	height: 16px !important;
+	margin-right: 10px !important;
+	background: #8c8c8c !important;
+  }
+
+  .swiper-pagination-bullet-active {
+	background: var(--color-dark-blue) !important;
+  }
+}
+
+.wwb-makleri-slider__text {
+  font-family: "Inter", "Open Sans", sans-serif;
+  visibility: hidden;
+  width: 0;
+  height: 0;
+  opacity: 0;
+  position: absolute;
+  margin-top: 50px;
+
+  @media only screen and (min-width: 450px) {
+	margin-top: 0;
+  }
+
+  &.active {
+	display: flex;
+	visibility: visible;
+	flex-direction: column;
+	justify-content: center;
+	width: auto;
+	height: auto;
+	opacity: 1;
+	min-height: 337px;
+	position: relative;
+
+	.wwb-makleri-slider__makler {
+	  &::before {
+		height: 63px;
+	  }
+	}
+
+	.wwb-makleri-slider__title {
+	  animation-name: textShowLeft;
+	  animation-duration: 1.2s;
+	  animation-delay: 0.4s;
+	  animation-fill-mode: forwards;
+	}
+
+	.wwb-makleri-slider__role {
+	  animation-name: textShowLeft;
+	  animation-duration: 1.2s;
+	  animation-delay: 0.6s;
+	  animation-fill-mode: forwards;
+	}
+
+	.wwb-makleri-slider__description {
+	  animation-name: textShowUp;
+	  animation-duration: 1s;
+	  animation-delay: 1.3s;
+	  animation-fill-mode: forwards;
+	}
+
+	.wwb-makleri-slider__buttons {
+	  animation-name: textShowUp;
+	  animation-duration: 1s;
+	  animation-delay: 1.5s;
+	  animation-fill-mode: forwards;
+	}
+  }
+}
+
+.wwb-makleri-slider__makler {
+  position: relative;
+  padding-left: 25px;
+
+  &::before {
+	position: absolute;
+	top: 0;
+	left: 0;
+	display: block;
+	width: 8px;
+	height: 0;
+	content: "";
+	transition: height 1s;
+	background-color: var(--color-blue);
+  }
+}
+
+.wwb-makleri-slider__title {
+  font-size: 1.6rem;
+  margin: 0;
+  opacity: 0;
+  color: black !important;
+}
+
+.wwb-makleri-slider__role {
+  font-size: 0.9rem;
+  line-height: 1;
+  margin: 0;
+  text-transform: uppercase;
+  opacity: 0;
+  color: grey;
+}
+
+.wwb-makleri-slider__description {
+  margin-top: 10px;
+  opacity: 0;
+}
+
+.wwb-makleri-slider__buttons {
+  margin-top: 20px;
+  opacity: 0;
+  display: flex;
+  flex-wrap: wrap;
+
+   & > * {
+	 margin-bottom: 20px;
+   }
+}
+
+.wwb-makleri-slider__buttonMore {
+  margin-right: 20px;
+}
+
+.wwb-makleri-slider__buttonArchive {
+  display: flex;
+  align-items: center;
+}
+
+@keyframes textShowLeft {
+  from {
+	opacity: 0;
+	transform: translateX(15px);
+  }
+
+  to {
+	opacity: 1;
+	transform: translateX(0);
+  }
+}
+
+@keyframes textShowUp {
+  from {
+	opacity: 0;
+	transform: translateY(15px);
+  }
+
+  to {
+	opacity: 1;
+	transform: translateX(0);
+  }
+}

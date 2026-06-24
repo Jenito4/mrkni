@@ -1,0 +1,61 @@
+.nav-primary--mobile {
+  .navigation--mobile {
+    list-style-type: none;
+    padding-left: 0;
+  }
+
+  .sub-menu {
+    width: 100%;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+    padding-left: 1.05rem;
+    list-style-type: none;
+    background-color: $nav__sub-menu--background;
+
+    a {
+      display: flex !important;
+      flex-wrap: nowrap;
+      padding: 10px 0 10px 25px;
+      color: var(--color-dark-blue);
+      font-weight: 400;
+    }
+  }
+
+  .menu-item.js_active {
+    .sub-menu {
+      display: block;
+    }
+  }
+
+  .sub__left {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 32px;
+    max-width: 32px;
+    height: 32px;
+    margin-left: -8px;
+    border-radius: 3px;
+  }
+
+  .sub__right {
+    display: flex;
+    align-items: center;
+    flex-direction: revert;
+    padding-left: 15px;
+  }
+
+  .sub__image {
+    width: 20px;
+    height: 20px;
+  }
+
+  .sub__title {
+    font-size: 0.8rem;
+    font-weight: 400;
+  }
+
+  .sub__description {
+    display: none;
+  }
+}

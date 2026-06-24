@@ -1,0 +1,114 @@
+#mapa {
+  width: 100%;
+  height: 400px;
+
+  @media only screen and (min-height: 800px) {
+    height: 600px;
+  }
+
+  .card {
+    padding: 0;
+    z-index: 100;
+    width: 260px !important;
+    transform: translateX(20px) !important;
+
+    img {
+      width: 100%;
+      height: 165px;
+    }
+
+    .close {
+      top: 5px;
+      right: 10px;
+    }
+  }
+}
+
+.estate__cardText {
+  font-size: 0.93rem;
+  font-weight: 700;
+  margin-right: 20px;
+  margin-left: 10px;
+  color: var(--color-white);
+  text-shadow: 0 2px 3px black, 0 8px 13px rgb(0 0 0 / 10%), 0 18px 23px rgb(0 0 0 / 10%);
+  font-family: 'Poppins', sans-serif;
+}
+
+.estate__cardHeader {
+  position: relative;
+}
+
+.estate__cardImage {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.estate__cardTitle {
+  h3 {
+    font-size: 1.05rem;
+    margin-bottom: 5px;
+    margin-top: 0;
+  }
+}
+
+.estate__cardType {
+  font-family: "Poppins", sans-serif;
+  font-size: 0.7rem;
+  font-weight: 700;
+  position: absolute;
+  top: 10px;
+  left: 0;
+  padding: 3px 14px;
+  text-transform: uppercase;
+  color: var(--color-white);
+  background: var(--gradient-blue--rtl);
+
+  &::before {
+    position: absolute;
+    top: -2px;
+    left: 0;
+    width: 5px;
+    height: 10px;
+    content: "";
+    transform: skewY(-47deg);
+    background-color: var(--color-dark-blue);
+  }
+
+  &.estate__cardType--prodej,
+  &.estate__cardType--prodano {
+    background: var(--gradient-red--rtl);
+
+    &::before {
+      background: var(--gradient-red--rtl) !important;
+    }
+  }
+}
+
+.estate__cardDetails {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  display: flex;
+}
+
+.estate__cardDisposition,
+.estate__cardSize {
+  display: flex;
+  align-items: center;
+
+  svg {
+    display: block;
+    width: 27px;
+    height: 27px;
+    padding: 5px;
+    border-radius: 5px;
+    background-color: var(--color-white);
+    box-shadow: 0 14px 28px rgba(0, 0, 0, 0.25), 0 10px 10px rgba(0, 0, 0, 0.22);
+  }
+}
+
+.estate__cardBody,
+.estate__cardFooter {
+  padding: 10px 15px;
+}

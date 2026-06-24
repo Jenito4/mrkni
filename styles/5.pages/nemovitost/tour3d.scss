@@ -1,0 +1,75 @@
+#estate__3d {
+  display: flex;
+  max-width: 100%;
+  align-items: center;
+  flex-direction: column;
+  margin: 40px 0 40px;
+
+  @media only screen and (min-width: 768px) {
+    margin: 110px 0 70px;
+    flex-direction: row;
+  }
+
+  iframe {
+    width: 100%;
+    aspect-ratio: 16/9;
+    height: auto;
+  }
+}
+
+.estate__3d_left {
+  width: 100%;
+  padding: 0 15px;
+
+  @media only screen and (min-width: 768px) {
+    width: 50%;
+  }
+}
+
+.estate__3d_right {
+  width: 100%;
+
+  @media only screen and (min-width: 768px) {
+    width: 50%;
+  }
+}
+
+#estate__layout {
+  padding: 30px 0;
+  position: relative;
+  border-top: 2px solid var(--color-grey);
+
+  @media only screen and (min-width: 768px) {
+    padding: 30px 0;
+  }
+
+  & > h2 {
+    text-align: center;
+    padding-bottom: 25px;
+  }
+
+  .estate__layoutContainer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+
+    a {
+      text-decoration: none !important;
+    }
+
+    img, iframe {
+      width: 300px;
+      height: 300px;
+      object-fit: contain;
+    }
+
+    .layout__label--mini {
+      font-weight: 400;
+      text-align: center;
+      padding: 2px 12px;
+      font-size: 0.7rem;
+      color: var(--color-dark-blue);
+      text-decoration: unset !important;
+    }
+  }
+}

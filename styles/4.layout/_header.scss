@@ -1,0 +1,280 @@
+// Fix header if logged in as admin
+body.admin-bar {
+  header#header {
+    top: 32px;
+  }
+}
+
+// When page is scrolled
+body.js_page-scrolled {
+  #header {
+    position: fixed;
+    transition: background-color 0.3s, box-shadow 0.3s;
+    background: var(--color-dark-blue);
+    opacity: 0.9;
+    @apply shadow-lg;
+  }
+
+  @media only screen and (min-width: 1124px) {
+    .header__right {
+      margin-top: 0;
+    }
+  }
+}
+
+body:not(.home) {
+  #header {
+    background: var(--color-dark-blue);
+  }
+}
+
+// Menu active on mobile/tablet
+body.js_menu-active {
+  #header {
+    background: var(--color-dark-blue);
+  }
+}
+
+#header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: transparent;
+  height: var(--height-header--mobile);
+  z-index: 7000;
+  background: var(--color-dark-blue);
+  opacity: .8;
+
+  @screen md {
+    height: var(--height-header--desktop);
+  }
+}
+
+.header__container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 100%;
+  height: 100%;
+  padding: 0 10px 0 20px;
+  z-index: 100;
+  position: relative;
+  width: 1300px;
+  margin: 0 auto;
+
+  @media only screen and (max-width: 767px) {
+    padding: 0;
+  }
+
+  @media only screen and (min-width: 768px) {
+    padding: 0 20px;
+  }
+}
+
+.header__left {
+  display: flex;
+  align-items: center;
+  flex-basis: 40%;
+  justify-content: flex-start;
+  transition: margin-top 0.23s;
+  margin-top: 0;
+
+  @media only screen and (min-width: 1124px) {
+    margin-top: 0;
+  }
+
+  .nav-primary {
+    justify-content: left;
+    min-width: unset;
+
+    #menu-hlavni-menu {
+      li:nth-child(4),
+      li:nth-child(5),
+      li:nth-child(6) {
+        display: none;
+      }
+    }
+  }
+}
+
+.header__left .header-contacts {
+  position: absolute;
+  top: 50%;
+  left: 15px;
+  -webkit-transform: translateY(-50%);
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: row;
+  flex-grow: 1;
+  flex-shrink: 0;
+
+  a {
+    display: inline-block;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-right: 5px;
+    padding-left: 5px;
+    color: #fff;
+    text-decoration: none;
+
+    svg {
+      display: inline-block;
+      width: 1.4em;
+      height: 1.4em;
+      fill: currentColor;
+    }
+
+    span {
+      display: none;
+      margin-left: 0.5em;
+      fill: currentColor;
+    }
+  }
+
+  a + a {
+    margin-left: 10px;
+  }
+}
+
+@media only screen and (min-width: 1124px) {
+  .header__left .header-contacts {
+    position: static;
+    -webkit-transform: none;
+    transform: none;
+
+    a::after {
+      content: '';
+      position: relative;
+      bottom: -10px;
+      display: block;
+      width: 90%;
+      height: 1px;
+      margin: auto;
+      background-color: transparent;
+    }
+
+    a:hover {}
+    a:hover::after {
+      background-color: #fff;
+    }
+
+    a + a {
+      margin-left: 20px;
+    }
+
+    a > span {
+      display: inline-block;
+    }
+  }
+}
+
+.header__center {
+  display: flex;
+  height: 100%;
+  width: auto;
+  margin: 0 auto;
+
+  .header__brand {
+    display: flex;
+    flex-grow: 1;
+    flex-shrink: 0;
+    align-items: center;
+
+    img {
+      display: block;
+      width: 120px;
+
+      @media (min-width: 768px) {
+        position: relative;
+        top: -5px;
+        width: 180px;
+      }
+    }
+  }
+}
+
+.header__right {
+  display: flex;
+  align-items: center;
+  flex-basis: 40%;
+  justify-content: flex-end;
+  transition: margin-top 0.23s;
+  margin-top: 0;
+
+  @media only screen and (min-width: 1124px) {
+    margin-top: 0;
+  }
+
+  .nav-primary {
+    justify-content: right;
+    min-width: unset;
+
+    #menu-hlavni-menu-1 {
+      li:nth-child(1),
+      li:nth-child(2),
+      li:nth-child(3) {
+        display: none;
+      }
+    }
+  }
+}
+
+.header__socials {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+.header__socials--facebook,
+.header__socials--spotify,
+.header__socials--linkedin,
+.header__socials--tiktok,
+.header__socials--messenger,
+.header__socials--youtube,
+.header__socials--instagram {
+  display: block;
+  width: 17px;
+  height: 17px;
+  margin-left: 10px;
+
+  svg {
+    width: 100%;
+    height: 100%;
+  }
+
+  &:hover,
+  &:focus {
+    opacity: 0.7;
+  }
+}
+
+.header__topRight {
+  display: none;
+
+  @media only screen and (min-width: 1124px) {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    top: 14px;
+    right: 48px;
+    opacity: 0.9;
+    transition: opacity 0.23s, transform 0.23s;
+    transform: translateY(0);
+  }
+
+  .header__search {
+    margin-left: 20px;
+
+    svg {
+      width: 16px;
+      height: 16px;
+      fill: white;
+    }
+
+    &:hover,
+    &:focus {
+      opacity: 0.8;
+    }
+  }
+}

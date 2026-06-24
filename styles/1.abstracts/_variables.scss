@@ -1,0 +1,27 @@
+// Fill them in THEME section of tailwind.config.js and use them as theme('colors.red')
+
+:root {
+  // Header heights for calc functions
+  --height-header--desktop: 90px;
+  --height-header--mobile: 60px;
+
+  // Colors
+  --color-black: #191919;
+  --color-dark-blue: #194453;
+  --color-blue: #009EE3;
+  --color-red: #cd152d;
+  --color-grey: #cecece;
+  --color-white: #fff;
+  --color-grey-nav: #f0f0f0;
+
+  // Gradients
+  --gradient-blue-dark: linear-gradient(90deg, #00244c 0%, #021b38 100%);
+  --gradient-blue: linear-gradient(107deg, rgba(1, 59, 124, 1) 0%, rgba(0, 31, 64, 1) 100%);
+  --gradient-blue--rtl: linear-gradient(107deg, rgba(0, 31, 64, 1) 0%, rgba(1, 59, 124, 1) 100%);
+  --gradient-red--rtl: linear-gradient(107deg, #ab0318 0%, #cd152d 100%);
+  --gradient-grey: linear-gradient(-180deg, #ffffff 0%, #f7f7f7 100%);
+}
+
+// Breakpoints ( used in Media queries ) cant be CSS variables
+$breakpoint-nav--desktop: 512px;
+$breakpoint-nav--tablet: theme("screens.sm");

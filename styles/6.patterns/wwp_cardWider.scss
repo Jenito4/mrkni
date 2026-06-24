@@ -1,0 +1,66 @@
+.wwp_cardWider {
+  --tw-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #000), var(--tw-ring-shadow, 0 0 #000), var(--tw-shadow);
+  padding: 10px 15px;
+  border-radius: 7px;
+  text-align: center;
+  background-color: white;
+
+  @media only screen and (min-width: 870px) {
+    display: flex;
+    flex-wrap: nowrap;
+    text-align: left;
+  }
+}
+
+.wwp_cardWider__first {
+  figure {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    img {
+      margin: 0 auto;
+      border-radius: 100% !important;
+      width: 150px;
+      height: 150px;
+    }
+  }
+}
+
+.wwp_cardWider__second {
+  h3 {
+    margin-bottom: 0 !important;
+  }
+
+  a {
+    font-size: 0.95rem;
+  }
+
+  @media only screen and (max-width: 870px) {
+    margin-left: 0 !important;
+  }
+}
+
+.wwp_cardWider__third {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+
+  p {
+    margin-bottom: 0;
+    margin-top: 0;
+  }
+
+  @media only screen and (max-width: 870px) {
+    justify-content: center;
+  }
+
+  img {
+    width: 180px !important;
+  }
+
+  figure {
+    margin-bottom: 0;
+  }
+}

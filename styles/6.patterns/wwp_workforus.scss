@@ -1,0 +1,7 @@
+.wwp_workforus {
+  @media only screen and (max-width: 599px) {
+    & > .wp-block-column:first-child {
+      margin-bottom: 30px;
+    }
+  }
+}

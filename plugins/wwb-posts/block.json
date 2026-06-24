@@ -1,0 +1,18 @@
+{
+	"$schema": "https://json.schemastore.org/block.json",
+	"apiVersion": 2,
+	"name": "create-block/wwb-posts",
+	"version": "1.0.0",
+	"title": "Zvýrazněné příspěvky",
+	"category": "wwb-category",
+	"icon": "embed-post",
+	"description": "Blok zvýrazněných příspěvků.",
+	"supports": {
+		"html": false,
+		"multiple": false
+	},
+	"textdomain": "wwb-posts",
+	"editorScript": "file:./build/index.js",
+	"editorStyle": "file:./build/index.css",
+	"style": "file:./build/style-index.css"
+}

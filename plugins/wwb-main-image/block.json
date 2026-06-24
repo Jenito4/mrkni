@@ -1,0 +1,43 @@
+{
+	"$schema": "https://json.schemastore.org/block.json",
+	"apiVersion": 2,
+	"name": "webwings-blocks/wwb-main-image",
+	"version": "1.0.0",
+	"title": "Hlavní fotka",
+	"category": "wwb-category",
+	"icon": "admin-users",
+	"description": "Hlavní fotka webu.",
+	"supports": {
+		"html": false
+	},
+	"attributes": {
+		"titleSmall": {
+			"type": "string",
+			"default": ""
+		},
+		"titleMain": {
+			"type": "string",
+			"default": ""
+		},
+		"content": {
+			"type": "string",
+			"default": ""
+		},
+		"imagePerson": {
+			"type": "string",
+			"default": ""
+		},
+		"personName": {
+			"type": "string",
+			"default": ""
+		},
+		"personRole": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"textdomain": "wwb-main-image",
+	"editorScript": "file:./build/index.js",
+	"editorStyle": "file:./build/index.css",
+	"style": "file:./build/style-index.css"
+}

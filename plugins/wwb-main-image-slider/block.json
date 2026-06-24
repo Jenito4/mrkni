@@ -1,0 +1,18 @@
+{
+	"$schema": "https://json.schemastore.org/block.json",
+	"apiVersion": 2,
+	"name": "create-block/wwb-main-image-slider",
+	"version": "1.0.0",
+	"title": "Hlavní fotka - slider",
+	"category": "wwb-category",
+	"icon": "admin-multisite",
+	"description": "Slider hlavní fotky",
+	"supports": {
+		"html": false,
+	    "multiple": false
+	},
+	"textdomain": "wwb-main-image-slider",
+	"editorScript": "file:./build/index.js",
+	"editorStyle": "file:./build/index.css",
+	"style": "file:./build/style-index.css"
+}

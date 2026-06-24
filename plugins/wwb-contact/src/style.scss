@@ -1,0 +1,216 @@
+/**
+ * The following styles get applied both on the front of your site
+ * and in the editor.
+ *
+ * Replace them with your own styles or remove the file completely.
+ */
+
+//.wp-block-webwings-blocks-wwb-contact {
+//	background-color: #21759b;
+//	color: #fff;
+//	padding: 2px;
+//}
+
+.wwb-contact {
+  font-size: 0.96rem;
+  padding: 25px;
+  border: 1px solid #dbdbdb;
+  display: flex;
+  flex-direction: column;
+
+  @media only screen and (min-width: 1124px) {
+    flex-direction: row;
+  }
+
+  a {
+	font-size: 0.9rem;
+  }
+}
+
+.wwb-contact__address,
+.wwb-contact__openingHours,
+.wwb-contact__phone,
+.wwb-contact__email {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  margin-bottom: 10px;
+
+  svg {
+	width: 20px;
+	height: 20px;
+	display: block;
+	margin-right: 13px;
+	fill: var(--color-dark-blue);
+  }
+}
+
+.wwb-contact__address {
+}
+
+.wwb-contact__openingHours {
+  line-height: 1.4;
+
+  p {
+	margin: 0;
+  }
+
+  svg {
+	width: 18px;
+	height: 18px
+  }
+
+  strong {
+	font-weight: 500;
+  }
+}
+
+.wwb-contact__phone {
+  svg {
+	width: 18px;
+	height: 18px
+  }
+}
+
+.wwb-contact__email {
+  svg {
+	width: 18px;
+	height: 18px
+  }
+}
+
+.wwb-contact__additionalInfo {
+  margin-top: 30px;
+
+  p {
+	margin: 14px 0;
+	line-height: 1.5;
+  }
+}
+
+.wwb-contact__socials {
+  display: flex;
+  align-items: center;
+  margin-top: 23px;
+  margin-bottom: 23px;
+
+  @media only screen and (min-width: 1124px) {
+    margin-bottom: 0;
+  }
+
+  a {
+	margin-right: 10px;
+  }
+}
+
+.wwb-contact__facebook {
+  display: block;
+  width: 25px;
+  height: 25px;
+  transform: scale(1);
+	transition: transform .25s ease;
+
+  svg {
+	width: 100%;
+	height: 100%;
+  }
+
+  &:hover {
+    transform: scale(1.1);
+	  transition: transform .25s ease;
+  }
+}
+
+.wwb-contact__instagram {
+  display: block;
+  width: 25px;
+  height: 25px;
+  transform: scale(1);
+	transition: transform .25s ease;
+
+  svg {
+	width: 100%;
+	height: 100%;
+  }
+
+  &:hover {
+    transform: scale(1.1);
+	  transition: transform .25s ease;
+  }
+}
+
+.wwb-contact__youtube {
+  display: block;
+  width: 25px;
+  height: 25px;
+  transform: scale(1);
+	transition: transform .25s ease;
+
+  svg {
+	width: 100%;
+	height: 100%;
+  }
+
+  &:hover {
+    transform: scale(1.1);
+	  transition: transform .25s ease;
+  }
+}
+
+.wwb-contact__spotify {
+  display: block;
+  width: 25px;
+  height: 25px;
+  transform: scale(1);
+	transition: transform .25s ease;
+
+  svg {
+	width: 100%;
+	height: 100%;
+  }
+
+  &:hover {
+    transform: scale(1.1);
+	  transition: transform .25s ease;
+  }
+}
+
+.wwb-contact__linkedin {
+  display: block;
+  width: 25px;
+  height: 25px;
+  transform: scale(1);
+	transition: transform .25s ease;
+
+  svg {
+	width: 100%;
+	height: 100%;
+  }
+
+  &:hover {
+    transform: scale(1.1);
+	  transition: transform .25s ease;
+  }
+}
+
+.wwb-contact__left {
+  width: 100%;
+
+  @media only screen and (min-width: 1124px) {
+	width: 50%;
+  }
+}
+
+
+.wwb-contact__right {
+  width: 100%;
+
+  @media only screen and (min-width: 1124px) {
+	width: 50%;
+  }
+
+  iframe {
+	width: 100%;
+	height: 100%;
+  }
+}

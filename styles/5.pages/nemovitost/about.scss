@@ -1,0 +1,89 @@
+#estate__about {
+  max-width: 100%;
+  padding-top: 20px;
+
+  h2 {
+    text-align: center;
+  }
+}
+
+.estate__bg {
+  width: 100%;
+  background: var(--gradient-grey);
+}
+
+.estate__aboutContainer {
+  display: flex;
+  flex-direction: column;
+  font-family: "Poppins", sans-serif;
+  padding: 40px 0;
+  border-top: 2px solid var(--color-grey);
+
+  @media only screen and (min-width: 768px) {
+    flex-direction: row;
+  }
+
+  & > div {
+    width: 100%;
+  }
+
+  & > div:first-child {
+    @media only screen and (min-width: 768px) {
+      width: auto;
+      min-width: 250px;
+      margin-right: 30px;
+      padding-right: 30px;
+      border-right: 2px solid var(--color-grey);
+    }
+  }
+
+  .estate__about-description {
+    border-top: 2px solid var(--color-grey);
+
+    @media only screen and (min-width: 768px) {
+      border: unset;
+    }
+  }
+}
+
+.estate__aboutItem {
+  padding-top: 20px;
+  padding-bottom: 20px;
+  display: grid;
+
+  @media only screen and (min-width: 768px) {
+    padding: 0;
+  }
+
+  @media only screen and (min-width: 384px) {
+    display: inherit;
+  }
+}
+
+.estate__aboutItemTitle {
+  display: flex;
+  align-items: center;
+  color: var(--color-dark-blue);
+
+  @media only screen and (min-width: 768px) {
+    padding-top: 20px;
+  }
+
+  svg {
+    margin-right: 10px;
+    fill: var(--color-dark-blue);
+  }
+}
+
+.estate__aboutItemText {
+  color: var(--color-black);
+  font-size: 1rem;
+  font-weight: 300;
+  display: block;
+  margin-top: 7px;
+
+  p {
+    margin-top: 10px;
+    margin-bottom: 10px;
+  }
+}

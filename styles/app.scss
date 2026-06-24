@@ -1,0 +1,124 @@
+/*! purgecss start ignore */
+@import '../../node_modules/swiper/swiper-bundle.min.css';
+@import '../../node_modules/aos/dist/aos.css';
+/*! purgecss end ignore */
+
+@import 'tailwindcss/base';
+
+// 1. ABSTRACT
+@import '1.abstracts/variables';
+@import '1.abstracts/z-index';
+
+// 2. GLOBAL
+@import '2.base/typography';
+@import '2.base/global';
+@import '2.base/images';
+@import '2.base/headings';
+@import '2.base/container';
+@import '2.base/animations';
+
+// 3. COMPONENTS
+@import '3.components/buttons';
+@import '3.components/hamburger';
+@import '3.components/tables';
+@import '3.components/inputs';
+@import '3.components/scrollbar';
+@import '3.components/map';
+@import '3.components/container';
+@import '3.components/estate';
+@import '3.components/pagination';
+@import '3.components/filters';
+@import '3.components/search';
+@import '3.components/blogCategories';
+
+// 4. LAYOUT
+@import '4.layout/header';
+@import '4.layout/footer';
+@import '4.layout/navigation';
+@import '4.layout/sidebar';
+@import '4.layout/page-header';
+@import '4.layout/page-header-makler';
+
+// 5. PAGES
+@import '5.pages/pages/home';
+@import '5.pages/pages/404';
+
+// 5. POSTS
+@import '5.pages/posts/archive';
+@import '5.pages/posts/detail';
+@import '5.pages/nemovitost/intro';
+@import '5.pages/nemovitost/global';
+@import '5.pages/nemovitost/map';
+@import '5.pages/nemovitost/about';
+@import '5.pages/nemovitost/makler';
+@import '5.pages/nemovitost/files';
+@import '5.pages/nemovitost/tour3d';
+@import '5.pages/nemovitost/video';
+@import '5.pages/nemovitost/gallery';
+@import '5.pages/nemovitost/detail';
+@import '5.pages/nemovitost/tabs';
+@import '5.pages/makler/detail';
+@import '5.pages/makler/makler-bar';
+
+// 6. PATTERNS
+@import '6.patterns/wwp_faq';
+@import '6.patterns/wwp_pageMakler';
+@import '6.patterns/wwp_makleri';
+@import '6.patterns/wwp_funcalc';
+@import '6.patterns/wwp_columns';
+@import '6.patterns/wwp_doubleTitle';
+@import '6.patterns/wwp_kancelar';
+@import '6.patterns/wwp_partners';
+@import '6.patterns/wwp_buttonCols';
+@import '6.patterns/wwp_card';
+@import '6.patterns/wwp_cardWider';
+@import '6.patterns/wwp_forInvestors';
+@import '6.patterns/wwp_contact';
+@import '6.patterns/wwp_dominique';
+@import '6.patterns/wwp_workforus';
+@import '6.patterns/wwp_price-estimation';
+
+// 7. SPECIAL
+@import '7.special/special__btnPosts';
+
+// 8. UAGB
+@import '8.uagb/faq';
+
+// 9. FIX wp blocks
+@import '9.gutenbergBlocks/mediaText';
+@import '9.gutenbergBlocks/columns';
+
+// 10. Widgets
+@import '10.widget/widgetRating';
+
+// TAILWIND
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+@import 'hypoCalc';
+
+#main .kb-row-layout-wrap .kt-row-column-wrap.kt-has-2-columns,
+.home #main .kb-row-layout-wrap .kt-row-column-wrap.kt-has-1-columns,
+.chci-prodat #main .kb-row-layout-wrap .kt-row-column-wrap.kt-has-3-columns {
+  max-width: 1200px;
+}
+
+#cmplz-manage-consent {
+  .cmplz-cookiebanner .cmplz-title {
+    font-weight: 600;
+  }
+
+  .cmplz-manage-consent {
+  box-shadow: 0px 0px 15px -5px rgba(66, 68, 90, 1);
+  }
+}
+
+.wwb-main-image__content-review {
+  width: 225px;
+  height: auto;
+  margin: auto;
+
+  @media only screen and (min-width: 768px) {
+    width: 245px;
+  }
+}

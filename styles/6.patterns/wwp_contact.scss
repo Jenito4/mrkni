@@ -1,0 +1,14 @@
+.wwp_contact {
+  @media only screen and (max-width: 1100px) {
+    display: flex !important;
+    flex-direction: column;
+  }
+
+  .wp-block-column {
+    @media only screen and (max-width: 1100px) {
+      flex-basis: 100% !important;
+      margin-left: 0;
+      margin-right: 0;
+    }
+  }
+}

@@ -1,0 +1,51 @@
+#estate__files {
+  text-align: center;
+  padding-top: 30px;
+  padding-bottom: 30px;
+
+  border-top: 2px solid var(--color-grey);
+
+  @media only screen and (min-width: 1124px) {
+    padding-top: 55px;
+    padding-bottom: 50px;
+
+    h2 {
+      margin-top: 0;
+    }
+  }
+
+  h2 {
+    text-align: center;
+  }
+}
+
+.estate__filesContainer {
+  display: flex;
+  justify-content: center;
+}
+
+.estate__file {
+  display: flex;
+  align-items: center;
+  margin-left: 15px;
+  margin-right: 15px;
+
+  svg {
+    width: 30px;
+    height: 40px;
+    margin-right: 10px;
+  }
+
+  span {
+    text-decoration: underline;
+    font-size: 0.96rem;
+  }
+
+  &:hover {
+    text-decoration: none;
+
+    span {
+      text-decoration: none;
+    }
+  }
+}

@@ -1,0 +1,189 @@
+/**
+ * The following styles get applied both on the front of your site
+ * and in the editor.
+ *
+ * Replace them with your own styles or remove the file completely.
+ */
+//
+//.wp-block-webwings-blocks-wwb-reviews {
+//	background-color: #21759b;
+//	color: #fff;
+//	padding: 2px;
+//}
+
+.wwb-reviews {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0 -15px;
+  position: relative;
+  opacity: 0;
+  animation: fadeInOpacity 1s forwards;
+  animation-delay: 0.7s;
+
+  @media only screen and (max-width: 991px) {
+    height: auto !important;
+  }
+}
+
+.wwb-reviews__review {
+  width: 100%;
+  min-height: 220px;
+  display: flex;
+  align-items: center;
+  font-size: 0.96rem;
+  line-height: 1.6;
+  padding: 35px 15px 35px;
+  left: auto;
+  right: auto;
+  position: relative;
+  opacity: 0;
+  animation: fadeInOpacity 1s forwards;
+
+  @media only screen and (max-width: 991px) {
+    top: auto !important;
+  }
+
+
+  @media only screen and (min-width: 992px) {
+	left: 0;
+	position: absolute;
+	width: 50%;
+  }
+
+  //&:nth-child(2) {
+	//min-height: 420px;
+  //}
+
+  &:nth-child(2n) {
+	right: 0;
+	left: auto;
+  }
+}
+
+.wwb-reviews__reviewInner {
+  border: 1px solid #f1f1f1;
+  width: 100%;
+  padding: 20px 30px 20px;
+  --tw-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #000), var(--tw-ring-shadow, 0 0 #000), var(--tw-shadow);
+  background-color: white;
+}
+
+.wwb-reviews__reviewInner {
+  position: relative;
+
+  & > svg {
+	width: 35px;
+	height: 35px;
+	position: absolute;
+	top: -45px;
+	left: 0;
+	fill: #012145;
+  }
+}
+
+.wwb-reviews__image {
+  & > div {
+	border-radius: 100%;
+	width: 48px;
+	height: 48px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	font-weight: 700;
+	font-family: "Inter", "Open Sans", sans-serif;
+  }
+
+  img {
+	border-radius: 100%;
+	width: 46px;
+	height: 46px;
+	line-height: 1;
+	object-fit: cover;
+	object-position: center;
+  }
+}
+
+.wwb-reviews__left {
+  display: flex;
+  align-items: center;
+}
+
+.wwb-reviews__personInfo {
+  margin-left: 15px;
+}
+
+.wwb-reviews__personName {
+  font-weight: 400;
+  font-family: 'Inter', 'Open Sans', sans-serif;
+}
+
+.wwb-reviews__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.wwb-reviews__service {
+  svg {
+	height: 35px;
+	display: block;
+  }
+}
+
+.wwb-reviews__loadMore {
+  text-align: center;
+  margin-bottom: 40px;
+  margin-top: 30px;
+  opacity: 0;
+  animation: fadeInOpacity 1s forwards;
+  animation-delay: 1.3s;
+}
+
+.reviewHidden {
+  display: none;
+}
+
+.stars {
+  height: 20px;
+  display: flex;
+  align-items: center;
+}
+
+.star {
+  font-size: x-large;
+  width: 20px;
+  display: inline-block;
+  color: #e1e1e1;
+}
+.star:last-child {
+  margin-right: 0;
+}
+.star:before {
+  content:'\2605';
+  height: 20px;
+  width: 20px;
+  //display: block;
+  line-height: 1;
+}
+.star.on {
+  color: #f5a623;
+}
+.star.half:after {
+  content:'\2605';
+  color: #f5a623;
+  position: absolute;
+  margin-left: -20px;
+  width: 10px;
+  overflow: hidden;
+}
+
+@keyframes fadeInOpacity {
+  0% {
+	opacity: 0;
+  }
+
+  100% {
+	opacity: 1;
+  }
+}

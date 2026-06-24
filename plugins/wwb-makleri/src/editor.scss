@@ -1,0 +1,16 @@
+/**
+ * The following styles get applied inside the editor only.
+ *
+ * Replace them with your own styles or remove the file completely.
+ */
+
+//.wp-block-webwings-blocks-wwb-makleri {
+//	border: 1px dotted #f00;
+//}
+
+.wwb-makleri__urlInput .block-editor-url-input__input {
+	border: 1px solid #757575 !important;
+	width: 100% !important;
+	position: relative !important;
+	border-radius: 3px !important;
+}

@@ -1,0 +1,221 @@
+body.home .uagb-section__inner-wrap {
+  max-width: 1260px;
+}
+
+.uagb-section__inner-wrap {
+  max-width: 1260px;
+}
+
+.image-text__container {
+  margin-bottom: unset;
+  gap: unset;
+
+  .text__container-blue {
+    background: var(--color-blue) !important;
+  }
+
+  .text__container {
+    color: var(--color-white);
+    background: var(--color-dark-blue);
+    opacity: .8;
+    padding: 40px 20px;
+
+    @media only screen and (min-width: 1500px) {
+      padding: 100px 100px 100px 320px;
+    }
+
+    h1:after,
+    h2:after,
+    h3:after,
+    h4:after {
+      background-color: var(--color-white);
+      bottom: -10px;
+      height: 1px;
+      width: 90%;
+      position: relative;
+      content: "";
+      display: block;
+      margin-left: 0;
+    }
+  }
+
+  .wp-block-image {
+    margin: unset;
+  }
+
+  .wp-block-column:not(:first-child) {
+    margin-left: unset;
+  }
+
+  figure {
+    object-fit: cover;
+    height: 100%;
+
+    img {
+      object-fit: cover;
+      height: 100%;
+    }
+  }
+}
+
+.order2 {
+  @media only screen and (max-width: 768px) {
+    flex-flow: column-reverse;
+  }
+
+  .text__container {
+    @media only screen and (min-width: 1500px) {
+      padding: 100px 320px 100px 100px;
+    }
+  }
+}
+
+.v-nabidce,
+.prodane {
+  .wwContainer {
+    background: var(--color-grey-nav);
+	  width: unset;
+  }
+
+  .estateGrid {
+		margin: 0 auto;
+	}
+
+  .page-header__topRight {
+    @media only screen and (max-width: 767px) {
+      margin-top: 2rem;
+    }
+  }
+}
+
+.support-container {
+  figure {
+    align-content: center;
+
+    img {
+      width: 250px;
+      margin: auto;
+
+      @media only screen and (max-width: 767px) {
+        width: 75%;
+      }
+    }
+  }
+}
+
+.wwb-reference-slider {
+  .wp-block-button {
+    margin-top: 30px;
+  }
+}
+
+.nase-sluzby {
+  .uagb-section__wrap {
+    padding: 40px 20px;
+
+    .wp-block-columns {
+      gap: 4rem;
+
+      @media only screen and (max-width: 767px) {
+        gap: 2.5rem;
+      }
+    
+      .wp-block-column {
+        margin: auto;
+      }
+    }
+  }
+
+  .uagb-section__wrap:last-child {
+    margin-top: 50px;
+  }
+}
+
+.wpcf7 {
+  form {
+    margin: auto;
+  }
+}
+
+.kontakt {
+  .wp-block-columns {
+    gap: 2rem;
+  }
+
+  .uagb-section__wrap:first-child {
+    margin-bottom: 50px;
+
+    .wp-block-column {
+      margin: auto;
+    }
+  }
+}
+
+.wwb-main-image__content {
+  flex-direction: column;
+	gap: 1rem;
+  width: 90%;
+
+  @media only screen and (max-width: 787px) {
+    top: 50%;
+    bottom: auto;
+  }
+
+  h1:after {
+    display: none;
+  }
+
+  .wwb-main-image__content-heading {
+    h1 {
+      margin-bottom: 0;
+      font-size: 1.6rem;
+      font-weight: 300;
+      text-shadow: 0 0 0.5em rgba(0,0,0,0.8), 0 0 2em rgba(0,0,0,0.8), 0 0 2em rgba(0,0,0,0.9);
+      text-transform: normal;
+
+      @media only screen and (min-width: 768px) {
+      font-size: 1.6rem;
+      }
+    }
+
+    p.wwb-hero__content {
+      position: relative;
+      margin: 0;
+      color: #fff;
+      text-align: center;
+      font-size: 2rem;
+      font-weight: 400;
+      text-shadow: 0 0 0.5em rgba(0,0,0,0.8), 0 0 2em rgba(0,0,0,0.9), 0 0 2em rgba(0,0,0,0.9);
+
+      @media only screen and (min-width: 512px) {
+          font-size: 3rem;
+      }
+
+      @media only screen and (min-width: 992px) {
+          font-size: 3rem;
+      }
+
+      @media only screen and (min-width: 992px) {
+          font-size: 3.5rem;
+      }
+    }
+  }
+}
+
+.wwb-main-image-slider {
+  .mainImage__container {
+    height: 70vh;
+
+    @media only screen and (min-width: 768px) {
+      height: 100vh;
+    }
+
+    img {
+      height: 70vh;
+
+      @media only screen and (min-width: 768px) {
+        height: 100vh;
+      }
+    }
+  }
+}

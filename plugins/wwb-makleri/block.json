@@ -1,0 +1,17 @@
+{
+	"$schema": "https://json.schemastore.org/block.json",
+	"apiVersion": 2,
+	"name": "webwings-blocks/wwb-makleri",
+	"version": "1.0.0",
+	"title": "Makléři - přehled",
+	"category": "wwb-category",
+	"icon": "excerpt-view",
+	"description": "Blok zobrazující makléře.",
+	"supports": {
+		"html": false
+	},
+	"textdomain": "wwb-makleri",
+	"editorScript": "file:./build/index.js",
+	"editorStyle": "file:./build/index.css",
+	"style": "file:./build/style-index.css"
+}

@@ -1,0 +1,110 @@
+.nav-primary {
+  display: none;
+
+  @media only screen and (min-width: 768px) {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 600px;
+    height: 100%;
+
+    .navigation {
+      display: flex;
+      align-items: center;
+      gap: 2.3rem;
+    }
+
+    li {
+      position: relative;
+      display: flex;
+      align-items: center;
+      height: 100%;
+      cursor: pointer;
+
+      a {
+        font-size: 17px;
+        padding: 6.8px 0 !important;
+        cursor: pointer;
+      }
+
+      &:not(.btn--header) {
+        a {
+          align-items: center;
+          height: 100%;
+          cursor: pointer;
+          text-decoration: none;
+          color: var(--color-white);
+
+          &:hover,
+          &:focus {
+            &:after {
+              background-color: var(--color-white);
+              bottom: -10px;
+              height: 1px;
+              width: 90%;
+              position: relative;
+              content: "";
+              display: block;
+              margin: auto;
+            }
+          }
+
+          &:after {
+            background-color: var(--color-dark-blue);
+            bottom: -10px;
+            height: 1px;
+            width: 90%;
+            position: relative;
+            content: "";
+            display: block;
+            margin: auto;
+          }
+        }
+      }
+
+      &:last-child {
+        background: var(--color-dark-blue);
+
+        a {
+          color: var(--color-white);
+
+          &:hover {
+            color: var(--color-white) !important;
+          }
+        }
+      }
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+    }
+
+    .menu-item-has-children {
+      & > a::after {
+        display: inline-block;
+        width: 9px;
+        height: 9px;
+        margin: 5px 0 0 5px;
+        content: "";
+        background-image: url("/images/dropdown.svg");
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: contain;
+      }
+
+      &:hover,
+      &:focus {
+        .sub-menu {
+          visibility: visible;
+          transform: translateX(-50%) translateY(0);
+          opacity: 1;
+        }
+      }
+    }
+
+    &.current_page_item {
+      font-weight: 300;
+    }
+  }
+}

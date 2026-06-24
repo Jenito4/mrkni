@@ -1,0 +1,53 @@
+/**
+ * The following styles get applied both on the front of your site
+ * and in the editor.
+ *
+ * Replace them with your own styles or remove the file completely.
+ */
+
+.wwb-rating {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.wwb-rating__firmy,
+.wwb-rating__fb,
+.wwb-rating__google {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 25px 38px 25px;
+  text-decoration: none;
+  color: black;
+
+  svg {
+	width: 44px;
+	height: 44px;
+  }
+
+  span {
+	padding-left: 14px;
+	font-size: 1.3rem;
+	color: var(--color-dark-blue);
+  }
+}
+
+.footer__top {
+	.wwb-rating__firmy,
+	.wwb-rating__fb,
+	.wwb-rating__google {
+		span {
+			padding-left: 14px;
+			font-size: 1.3rem;
+			color: var(--color-white);
+		}
+	}
+}
+
+
+.wwb-rating__firmy {
+  img {
+	//height: 19px;
+  }
+}

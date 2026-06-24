@@ -1,0 +1,43 @@
+.wwp_partners {
+  h3 {
+    text-align: center;
+    margin-bottom: 3rem;
+
+    &:after {
+      width: 90% !important;
+      background: var(--color-dark-blue) !important;
+    }
+  }
+
+  .wp-block-group__inner-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+
+    img {
+      height: 40px;
+      margin-right: 40px;
+      width: 186px;
+      object-fit: contain;
+      object-position: left;
+    }
+  }
+
+  @media only screen and (max-width: 500px) {
+    .wp-block-group__inner-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+
+      figure {
+        width: 100%;
+        margin-top: 15px;
+      }
+
+      img {
+        margin: 0 auto;
+        width: auto;
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+.blogCategories {
+  text-align: center;
+  width: 900px;
+  max-width: 100%;
+  margin: 20px auto 15px;
+
+  a {
+    padding: 7px;
+    display: inline-block;
+    font-family: 'Popins', sans-serif;
+
+    &.active {
+      font-weight: 700;
+    }
+  }
+}
